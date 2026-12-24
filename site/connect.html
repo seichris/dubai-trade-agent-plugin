@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connect ChatGPT and Claude · JeebLana</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/inbox.css">
+<style>
+.portal{max-width:1020px}.portal h1{max-width:900px;margin-bottom:20px}.portal .intro{max-width:620px;margin-bottom:38px}
+.hub{display:grid;grid-template-columns:1.04fr 1fr;gap:26px;align-items:start}.hub>*{min-width:0}
+.sheet h2{margin:0 0 15px}.sheet h3{margin:22px 0 4px}.sheet p{margin:8px 0 18px}.sheet details{padding:14px 0}.sheet .entry{padding:16px}
+.endpoint{display:flex;align-items:center;gap:12px;border-radius:14px;background:#f0f3ff;color:#203472;padding:10px 12px;flex-wrap:wrap}
+.endpoint code{flex:1;font-size:14px}.endpoint button{padding:9px 16px;font-size:14px}
+#review{max-width:700px;margin:0 auto 30px}.sheet .fine{font-size:14px;line-height:1.6}.hub .back{display:block}
+@media(max-width:820px){.hub{display:block}.sheet{padding:21px}}
+</style></head>
+<body><header><nav class="wrap"><a class="brand" href="/"><img src="/mark.svg" width="34" height="34" alt="">JeebLana</a><a href="/ask">Ask JeebLana</a><a href="/rates">Public rates</a><a class="btn" href="/requests#inbox">My requests</a></nav></header>
+<main class="wrap portal">
+<div id="feedback" role="status" hidden></div>
+<section class="sheet" id="review" hidden></section>
+<p class="label">ChatGPT &nbsp; / &nbsp; Claude</p>
+<h1>One sourcing <em>inbox.</em></h1>
+<p class="intro">Check prices, prepare a brief in chat and follow supplier replies here. Only requests you choose to share are visible to your connected apps.</p>
+<div class="hub">
+<div>
+<section class="sheet">
+<h2>Connect an app</h2>
+<p>Use this MCP server address in either app. Finish both connections in this browser to use the same inbox.</p>
+<div class="endpoint"><code>https://jeeblana.com/mcp</code><button id="copy">Copy</button></div>
+<details><summary>ChatGPT</summary><p>Open Plugins and select +, then Add custom MCP server. Name it JeebLana, paste the address, select OAuth and create the plugin. Install it and approve access on jeeblana.com.</p><a href="https://developers.openai.com/plugins/deploy/connect-chatgpt" target="_blank" rel="noopener">OpenAI instructions ↗</a></details>
+<details><summary>Claude</summary><p>Open Plugins or Connectors and select Add, then Add custom connector. Enter JeebLana and the server address. Choose OAuth with Automatic registration (DCR), connect and approve access on jeeblana.com. On organization plans, an admin may need to make the connector available first.</p><a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp" target="_blank" rel="noopener">Claude instructions ↗</a></details>
+<p class="fine">Custom connections depend on your plan and workspace permissions. Never paste a private request link into chat.</p>
+<h3>Try asking</h3><p>“Check prices for 500 kraft mailers in Dubai. Then list my shared requests.”</p>
+</section>
+<section class="sheet"><h2>Connected apps</h2><div id="apps"></div><p class="fine">Connection access lasts up to 30 days. Disconnect before clearing browser data. Your browser identifies this inbox. Keep your separate private links for recovery.</p></section>
+</div>
+<div>
+<section class="sheet"><h2>Drafts to review</h2><div id="drafts"></div><p class="fine">Chat drafts expire after 24 hours. A draft stays private until you approve it here.</p></section>
+<section class="sheet"><h2>Shared requests</h2><div id="shared"></div><div class="buttons"><button class="back" id="prev" hidden>← Previous</button><button class="back" id="next" hidden>More →</button></div>
+<a href="/requests#inbox">Choose a request from My requests ↗</a>
+<details><summary>Use a saved private link</summary>
+<label>Private request link<input id="receipt" type="password" autocomplete="off" placeholder="Paste your JeebLana receipt"></label>
+<button class="back" id="inspect">Check request →</button><div id="found"></div></details>
+<p class="fine">Sharing lets all connected apps read the brief and published replies. Stop sharing to block new reads. Previous chats may retain copies.</p>
+</section>
+</div></div></main>
+<footer class="wrap"><div>WEB3 LLC <a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/ask">Ask JeebLana</a></div></footer>
+<script type="module" src="/connect.js"></script></body></html>

@@ -98,6 +98,23 @@ $("request").onsubmit=async ev=>{
 $("edit").onclick=()=>{$("review").hidden=true;$("fields").hidden=false;pending="";flash()};
 $("switch").onclick=()=>$("inbox").hidden?inbox():start();
 $("return").onclick=inbox;$("another").onclick=start;
+$("share").onclick=async()=>{
+ if(!last||!current)return;
+ if(location.origin!=="https://jeeblana.com"){
+   flash("Copy your private link. Open the connected inbox on jeeblana.com and choose Use a saved private link.");return;
+ }
+ const key=current;
+ try{
+   await api("workspace",{action:"overview"});
+   await api("workspace",{action:"share",key,consent:true});
+   if(current===key)flash("This request is available to all apps connected to this inbox.");
+ }catch(e){fail(e)}
+};
+$("unshare").onclick=async()=>{
+ if(!last||!current)return;
+ const key=current;
+ try{await api("unshare",{},key);if(current===key)flash("This request is no longer shared with any connected app.")}catch(e){fail(e)}
+};
 $("copy").onclick=async()=>{
  try{await navigator.clipboard.writeText(link());flash("Private link copied. Keep it safe.")}
  catch{$("manual").hidden=false;$("manual").value=link();$("manual").select()}

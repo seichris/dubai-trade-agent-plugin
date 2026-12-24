@@ -7,3 +7,5 @@
   Cache-Control: no-store
 /requests
   Cache-Control: no-store
+/connect
+  Cache-Control: no-store

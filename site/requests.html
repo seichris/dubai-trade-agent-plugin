@@ -24,13 +24,16 @@
 <div class="buttons"><button type="button" class="movie" id="edit">Edit</button><button type="submit" id="submit">Submit request →</button></div></div>
 </form></section>
 <section id="inbox" hidden><p class="label">Private inbox</p><h1>My requests</h1><p>Saved in this browser. Use your private link to open a request on another device.</p>
-<div id="list"></div><button id="another">New sourcing request →</button></section>
+<p><a href="https://jeeblana.com/connect">Manage ChatGPT and Claude sharing →</a></p><div id="list"></div><button id="another">New sourcing request →</button></section>
 <section id="detail" hidden><button class="back" id="return">← All requests</button><div id="content"></div>
 <div class="sheet"><h2>Keep your private link</h2>
 <p>Anyone with this link can read or delete this request. Save it privately. We can’t recover a lost link.</p>
 <div class="buttons"><button id="copy">Copy private link</button><button class="movie" id="push">Enable browser alerts</button></div>
 <input id="manual" readonly hidden aria-label="Private link">
 <p class="fine" id="alerts"></p>
+<hr><h3>ChatGPT and Claude</h3>
+<p class="fine">If you share this request, all apps linked to your <a href="https://jeeblana.com/connect">connected inbox</a> can read the brief and published replies. Stop sharing to block new reads. Previous chats may retain copies.</p>
+<div class="buttons"><button id="share" class="back">Share with connected apps</button><button id="unshare" class="danger">Stop sharing everywhere</button></div>
 <details><summary>Privacy and removal</summary><p class="fine" id="expires"></p><button class="movie" id="forget">Forget on this device</button> <button class="danger" id="erase">Delete request</button></details></div>
 </section>
 </main><script type="module" src="/requests.js"></script><footer class="wrap"><div>WEB3 LLC <a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/rates">Public rates</a></div></footer></body></html>

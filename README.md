@@ -1,10 +1,16 @@
 # JeebLana
 
-Formerly Dubai Trade Agent. The plugin identifier stays `dubai-trade-agent` for compatibility. The directory edition may still show the original name. [Ask JeebLana](https://dubai-trade-agent.wimyz8pp.workers.dev/ask) for sourced public prices or prepare a custom brief. Lookups and quote requests are free during the pilot. Supplier and carrier charges are separate.
+Formerly Dubai Trade Agent. The plugin identifier stays `dubai-trade-agent` for compatibility. The directory edition may still show the original name. [Ask JeebLana](https://jeeblana.com/ask) for sourced public prices or prepare a custom brief. Lookups and quote requests are free during the pilot. Supplier and carrier charges are separate.
 
 A free prototype from WEB3 LLC for hardware founders building in China, testing in Dubai and selling internationally. Check figures against the wording of a quote. Separate complete offers from missing charges, draft follow-ups and update the decision after a new reply.
 
-[Interactive example](https://dubai-trade-agent.wimyz8pp.workers.dev/) · [Downloads](https://github.com/seichris/dubai-trade-agent-plugin/releases/latest) · [Privacy](https://dubai-trade-agent.wimyz8pp.workers.dev/privacy.html) · [Terms](https://dubai-trade-agent.wimyz8pp.workers.dev/terms.html)
+[Interactive example](https://jeeblana.com/) · [Downloads](https://github.com/seichris/dubai-trade-agent-plugin/releases/latest) · [Privacy](https://jeeblana.com/privacy.html) · [Terms](https://jeeblana.com/terms.html)
+
+## Connect ChatGPT or Claude
+
+[Connect to JeebLana](https://jeeblana.com/connect) using the remote MCP server at `https://jeeblana.com/mcp` and OAuth. Use the same browser to authorize both apps. You can compare public rates, list your shared requests, read published replies and prepare a private draft. Review each draft on the website before submitting it. Keep private receipt links out of chat.
+
+Existing requests stay private until you choose to share them. You can disconnect an app from the connections page. These custom connections are separate from the directory editions. Availability depends on your plan and workspace permissions.
 
 ## Install
 
@@ -30,7 +36,7 @@ Start a new session and ask “Run the JeebLana guided demo.” Try “Use the f
 
 ## Request quotes from the sourcing team
 
-[Submit on the website](https://dubai-trade-agent.wimyz8pp.workers.dev/requests) or ask the direct-download Claude or Codex plugin, “Prepare a sourcing request for 500 printed mailer boxes delivered to Shenzhen. Show me the brief before submitting.” Specify dimensions, materials and timing. Review the exact details. Only approve specifications you can share with suppliers. Omit personal information, exact addresses, confidential files and account credentials.
+[Submit on the website](https://jeeblana.com/requests) or ask the direct-download Claude or Codex plugin, “Prepare a sourcing request for 500 printed mailer boxes delivered to Shenzhen. Show me the brief before submitting.” Specify dimensions, materials and timing. Review the exact details. Only approve specifications you can share with suppliers. Omit personal information, exact addresses, confidential files and account credentials.
 
 With your approval, the optional request-quotes skill submits the brief to WEB3 LLC over HTTPS. The team handles sourcing asynchronously. We retain requests and replies for up to 90 days. Ask the plugin to check the request in the same private workspace, or open its local receipt to read updates, enable browser alerts or delete the request. Keep the receipt and key private. Anyone with the link can read and delete the request. No order is placed.
 
@@ -42,7 +48,7 @@ Ask “Help me source 100, 500 and 1,000 printed mailers for Shenzhen delivery. 
 
 The downloadable plugin includes a local inquiry ledger. It records drafts, delivery references and incoming replies while preventing duplicate claims. It has no built-in marketplace account or unattended polling. For manual delivery, send the draft yourself and provide the receipt and replies. Automatic search, delivery or collection requires an appropriately authorized tool in your host and permission for that operation. Taobao requires [prior written platform approval](https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250822113153903/20250822113153903.html) for third-party agents. AliExpress listing search alone does not grant messaging access. The directory editions are separate.
 
-[Explore public rates](https://dubai-trade-agent.wimyz8pp.workers.dev/rates) for warehousing, packaging and shipping. These never include your private seller conversations.
+[Explore public rates](https://jeeblana.com/rates) for warehousing, packaging and shipping. These never include your private seller conversations.
 
 ## Offline demonstration
 

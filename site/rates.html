@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Public prices · Dubai Trade Agent</title>
+<meta name="description" content="Check public UAE prices for packaging, storage, local deliveries, China imports and parcels to Europe and the United States.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="rates.css">
+<script defer src="rates.js"></script></head>
+<body><header><nav class="wrap"><a class="brand" href="./"><img src="mark.svg" width="38" height="38" alt="">Dubai Trade Agent</a><a href="./#demo">Try the demo</a><a class="btn" href="./#install">Get the plugin ↗</a></nav></header>
+<main class="wrap"><section class="intro"><p class="label">WEB3 LLC &nbsp; / &nbsp; Public catalogue</p>
+<h1>What do providers <em>charge?</em></h1>
+<p>Find a starting price for your next order. Check the service, units and exclusions before comparing quotes. All figures are in AED.</p></section>
+<div class="lanes" role="group" aria-label="Filter by service" id="lanes"></div>
+<div class="filters">
+<label>Search providers or services<input id="query" type="search" placeholder="Try FedEx, Berlin or mailer" autocomplete="off"></label>
+<label id="dest-label" hidden>EU destination<select id="dest"></select></label>
+<label id="kg-label" hidden>Parcel weight<select id="kg"></select></label>
+<label>Source status<select id="state"><option value="">All records</option><option value="active">Checked</option><option value="held">Needs review</option></select></label>
+<button id="clear" type="button">Reset</button></div>
+<div class="result"><strong id="summary" aria-live="polite">Loading prices…</strong><a id="example" href="?lane=dubai-eu&amp;country=Germany&amp;kg=1">Try 1 kg to Germany ↗</a></div>
+<p id="hint"></p>
+<div id="battery" hidden><strong>Sending a device with an installed lithium-ion battery?</strong>
+<p>These are base prices. No carrier has approved your parcel here. Get written confirmation for the route, packed size, weight, battery count, Wh rating, UN 38.3 test summary and packing instructions. Specify whether the battery is installed, packed separately or shipped alone.</p>
+<p>The <a href="https://www.dhl.com/content/dam/dhl/local/ae/dhl-express/documents/pdf/service_and_rate_guide_ae_en_2026.pdf#page=21">DHL UAE 2026 guide</a> lists no battery fee for eligible installed cells or batteries under PI967 Section II. PI966 Section II batteries packed with equipment add AED 25 per shipment. Check <a href="https://www.dhl.com/ae-en/home/express/help-and-support/frequently-asked-questions/getting-started/what-can-i-ship.html">DHL acceptance</a> and <a href="https://www.ups.com/ae/en/support/shipping-support/shipping-special-care-regulated-items/hazardous-materials-guide/how-to-ship-batteries">UPS battery guidance</a> before booking.</p></div>
+<noscript>Enable JavaScript for filters or <a href="https://dubai-trade-public-rates.wimyz8pp.workers.dev/catalogue">view the underlying catalogue</a>.</noscript>
+<section id="rows" aria-label="Public rate references"></section>
+<section class="about"><h2>How to read a price</h2>
+<p>A check means the published listing matched our rules on the date shown. A provider may change its quote for your dimensions, pickup point or battery classification. Confirm these details in writing. For air parcels, ask which is higher, the actual or volumetric weight.</p>
+<p>We check sources daily. Changes outside our price and service rules need review. The plugin withholds flagged entries, including sources we couldn’t reach. Older prices remain visible here with a warning.</p>
+<p>We don’t take bookings. No provider affiliation is implied. <a href="https://dubai-trade-public-rates.wimyz8pp.workers.dev/catalogue">View public data ↗</a></p></section>
+</main><footer><div class="wrap"><strong>Dubai Trade Agent</strong><span>WEB3 LLC</span><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/seichris/dubai-trade-agent-plugin/issues">Support</a></div></footer></body></html>

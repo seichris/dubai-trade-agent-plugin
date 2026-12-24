@@ -23,7 +23,7 @@ function card(r){
   if(r.quantity && r.provider==="Duboxx")amount.append(make("small","AED "+money(r.aed/r.quantity)+" per piece"));
   if(!active(r))amount.append(make("small","Last recorded only","held"));
   scope.append(make("span",r.basis),make("small",r.check));
-  if(r.countries)scope.append(make("small","Selected zone 4 destinations include "+r.countries.join(", ")+"."));
+  if(r.countries)scope.append(make("small","Destinations include "+r.countries.join(", ")+"."));
   const source=make("a","Source");
   source.href=r.source;source.target="_blank";source.rel="noopener noreferrer";source.setAttribute("aria-label",r.provider+" source for "+r.basis);
   link.append(source,make("small","Checked "+r.observed));
@@ -40,7 +40,7 @@ function configure(){
   $("dest-label").hidden=lane!=="dubai-eu";
   $("kg-label").hidden=!weights.length;
   $("dest").replaceChildren(new Option("All destinations",""),...countries.map(c=>new Option(c,c)));
-  $("kg").replaceChildren(new Option("All weights",""),...weights.map(n=>new Option(n+" kg",String(n))));
+  $("kg").replaceChildren(new Option("All weights",""),...weights.map(n=>new Option(n<1?n*1000+" g":n+" kg",String(n))));
   for(const btn of $("lanes").children)btn.setAttribute("aria-pressed",String(btn.dataset.lane===lane));
 }
 function render(){
@@ -50,10 +50,12 @@ function render(){
   const rows=rates.filter(r=>(lane==="all"||section(r)===lane)&&
     (!country||country===r.country||r.countries?.includes(country))&&
     (!weight||r.kg===Number(weight))&&(!state||active(r)===(state==="active"))&&
-    q.every(word=>[r.provider,r.basis,r.destination,r.country,...(r.countries||[]),labels[section(r)]].join(" ").toLowerCase().includes(word)));
+    q.every(word=>[r.provider,r.basis,r.check,r.destination,r.country,...(r.countries||[]),labels[section(r)]].join(" ").toLowerCase().includes(word)));
+  if(weight&&(country||lane==="dubai-us"))rows.sort((a,b)=>Number(active(b))-Number(active(a))||a.aed-b.aed);
+  $("battery").hidden=!["dubai-us","dubai-eu"].includes(lane);
   const count=new Set(rows.map(r=>r.provider)).size;
   $("summary").textContent=rows.length+" rates · "+count+(count===1?" provider":" providers")+" · "+rows.filter(r=>!active(r)).length+" flagged";
-  $("hint").textContent=weight?"Exact parcel weight only. Per-kg freight tiers are hidden. Compare service coverage before price.":"Grouped by service and provider. Prices use different units and may exclude fees.";
+  $("hint").textContent=weight?"Parcel references only. The 250 g examples use the 500 g tariff if the box fits that band. Check terms before comparing.":"Grouped by service and provider. Prices use different units and may exclude fees.";
   $("rows").replaceChildren(...(rows.length?rows.map(card):[make("p","No matches. Try another destination, weight or search term.")]));
   const params=new URLSearchParams();
   if(lane!=="all")params.set("lane",lane);

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dubai Trade Agent · Procurement for hardware founders</title>
+<meta name="description" content="Compare factory and freight offers, catch missing fees and keep a private rate book. A free plugin for hardware teams building in China and selling from Dubai.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><nav class="wrap"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="">Dubai Trade Agent</a><a href="#sourcing">Sourcing</a><a href="rates.html">Rates</a><a href="#story">Our story</a><a class="btn" href="#install">Get the plugin &nbsp; ↗</a></nav></header>
+<main><div class="grid"><section class="wrap hero">
+<div class="copy"><a class="tag" href="#sourcing"><i></i> New &nbsp; · &nbsp; Taobao &amp; AliExpress sourcing &nbsp; →</a>
+<h1>Source in China.<br>Ship from <em>Dubai.</em></h1>
+<p class="intro">An AI agent for hardware founders. Get comparable supplier quotes, spot missing costs and price delivery to Europe and the US.</p>
+<div class="actions"><a href="#sourcing" class="btn">Try a supplier request &nbsp; →</a><a href="#film" class="movie"><span>▷</span> Watch demo</a></div>
+</div>
+<div class="scene">
+<div class="panel">
+<div class="chrome"><span></span><span></span><span></span> <b>Shipment overview</b></div>
+<div class="inside">
+<div class="heading"><span class="boxicon"><img src="mark.svg" alt="" width="34"></span><div><strong>Bike computer</strong><small>1 device · Lithium battery installed</small></div></div>
+<div class="picks"><select id="destination" aria-label="Ship from Dubai to"><option value="Germany">Dubai → Germany</option><option value="US">Dubai → US</option><option value="France">Dubai → France</option><option value="Sweden">Dubai → Sweden</option></select>
+<div id="weights" role="group" aria-label="Packed weight"><button value="0.25" aria-pressed="true">250 g</button><button value="0.5">500 g</button><button value="1">1 kg</button></div></div>
+<div id="prices" aria-live="polite">Checking public rates…</div>
+<a id="browse" href="rates.html">Compare all rates &nbsp; ↗</a>
+</div></div>
+<div class="note"><span>!</span><div><strong>Battery acceptance pending</strong><small>Confirm with the carrier before booking.</small></div></div>
+</div>
+</section></div>
+<div class="band"><div class="wrap"><span>Shenzhen <small>Source &amp; build</small></span><b></b><span>Dubai <small>Test &amp; ship</small></span><b></b><span>EU &amp; US <small>Deliver</small></span></div></div>
+<section class="wrap split block" id="sourcing">
+<div><p class="label">Supplier enquiries</p><h2>One brief.<br><em>Two languages.</em></h2>
+<p>Choose a job and see what a supplier receives. Ask each shop for the same quantities, setup costs and delivery terms.</p><p>Bring listings from Taobao or AliExpress. The plugin tracks each request and the replies you provide. Send manually unless your workspace has a marketplace-approved buyer tool and you approve delivery.</p>
+<a class="more" href="#install">Get the sourcing plugin ↗</a></div>
+<div class="work"><div class="worktop"><strong>Request a quote</strong><small>Fictional example</small></div>
+<label>Service<select id="job"><option>Custom mailer boxes</option><option>Laser engraving</option><option>Product inspection</option></select></label>
+<div class="worktop"><strong>Message preview</strong><div id="languages"><button aria-pressed="true" value="zh">中文</button><button value="en">English</button></div></div>
+<p id="message" aria-live="polite" lang="zh"></p>
+<div class="worktop"><small>Draft only · Nothing sent</small><button id="copy">Copy draft</button></div></div></section>
+<section id="demo" class="wrap block">
+<p class="label">Interactive example &nbsp; / &nbsp; Fictional offers</p><h2>Three quotes for 500 bike computers</h2>
+<p class="lead">The order has to reach a Rotterdam warehouse via Dubai. Each unit contains a battery. Compare freight only, excluding duties and taxes.</p>
+<div class="desk">
+<div><table><caption>Shenzhen to Rotterdam</caption><thead><tr><th>Offer</th><th>Known cost</th><th>What’s covered</th></tr></thead><tbody>
+<tr><td>A</td><td>$840</td><td>Stops in Dubai</td></tr>
+<tr id="brow"><td>B</td><td id="cost">$2,100</td><td id="scope">Transfer fee unknown</td></tr>
+<tr><td>C</td><td>$2,350</td><td>Battery acceptance open</td></tr></tbody></table>
+<details><summary>Read the original offers</summary><div id="sources"></div></details>
+</div>
+<aside aria-live="polite"><p class="label" id="step">01 / 04</p><h3 id="result">No complete quote yet</h3><p id="reason">Ask B how much the Dubai transfer costs. The other two prices still leave a gap.</p><button id="next">Apply B’s $320 reply</button></aside></div>
+<p class="fine">This example replays a fixed case. Run the plugin to check your own documents.</p>
+</section>
+<section class="dark" id="film"><div class="wrap split block"><div><p class="label">The workflow &nbsp; / &nbsp; 02:00</p><h2>What changed since the last quote?</h2><p>Trace a price to its source. See a duplicate reply leave the total intact, then watch a correction reopen the decision for approval.</p></div>
+<video controls playsinline preload="none" poster="start.png" aria-label="Two-minute silent walkthrough with all steps in text" src="freight.mp4"></video></div></section>
+<section class="wrap block"><p class="label">Your private rate book</p><h2>Keep the terms behind the price</h2><div class="columns"><div><h3>Custom packaging</h3><p>Compare a setup charge and per-box cost at the quantity you actually need.</p></div><div><h3>Warehouse offers</h3><p>Check whether a minimum bill changes which provider costs less for the same work.</p></div><div><h3>Courier quotes</h3><p>Match the route and parcel specification. Retire expired offers and keep the original evidence.</p></div></div><p class="fine">You provide the rates. The plugin works with files in your chosen workspace. The public catalogue is separate from your private rates.</p></section>
+<div class="wrap" style="padding-bottom:4rem"><a class="btn" href="rates.html">Explore UAE and international rates ↗</a><p>Compare published rates for China, the UAE, Europe and the US. Check coverage and fees before ordering.</p></div>
+<section class="story" id="story"><div class="wrap split block"><img src="bicino.jpg" width="490" height="871" loading="lazy" alt="The Bicino cycling computer mounted on a bicycle in motion"><div><p class="label">From the founder of Bicino</p><h2>A bike computer started it.</h2><p>Building <a href="https://bicino.com">Bicino</a> taught us how many decisions sit between a working sample and a delivered product. Each new order means checking packaging, shipping and the terms behind each quote.</p>
+<p>Dubai is our base between China and international buyers. Here we can put a sample into the hands of riders from different backgrounds, see what confuses them and improve the next batch before testing overseas.</p><p class="label">Chris &nbsp; / &nbsp; Founder</p></div></div></section>
+<section class="wrap block" id="install"><p class="label">Free prototype &nbsp; / &nbsp; Version 0.4.0</p><h2>Try it with a fictional order</h2>
+<p class="lead">Choose a package for a host that can run Python 3.9 or later. After installation, ask “Run the Dubai Trade Agent guided demo.”</p>
+<div class="actions"><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.4.0/dubai-trade-agent-0.4.0.zip">Claude ZIP <span>↓</span></a><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.4.0/dubai-trade-agent-openai-0.4.0.zip">Codex ZIP <span>↓</span></a><a href="https://github.com/seichris/dubai-trade-agent-plugin#install">Installation guide ↗</a></div>
+<details><summary>Can I use the prototype without an AI account?</summary><p>Yes. The download includes the Python engine and a prepared reading of the synthetic documents. Follow the offline demonstration in the installation guide. Natural language reading requires a compatible host. Individual account and platform features vary.</p></details>
+<details><summary>Will it send messages or place an order?</summary><p>The bundled program works offline. Delivery requires your approval and a separate authorized buyer tool. No orders or payments are made. Review the documents, cargo conditions and charges yourself.</p></details>
+<details><summary>How does the comparison work?</summary><p>The model reads the supplied material. Python checks figures against the reading and totals confirmed charges. Missing evidence stays open. It cannot certify customs rules, taxes or dangerous goods acceptance.</p></details></section></main>
+<footer><div class="wrap"><strong>Dubai Trade Agent</strong> <span>WEB3 LLC</span> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin/issues">Support</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin">GitHub</a></div><p class="wrap">Independent software. No affiliation with Dubai Trade, Dubai Customs or Dubai Chambers.</p></footer></body></html>

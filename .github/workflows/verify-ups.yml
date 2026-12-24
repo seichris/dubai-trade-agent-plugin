@@ -6,10 +6,14 @@ on:
 permissions: {}
 jobs:
   verify:
+    if: github.repository == 'seichris/dubai-trade-agent-plugin' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 3
+    outputs:
+      checked: ${{ steps.guide.outputs.checked }}
     steps:
       - name: Verify the official PDF against the reviewed edition
+        id: guide
         shell: bash
         run: |
           set -euo pipefail
@@ -17,3 +21,33 @@ jobs:
             'https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3Ac02aba6b-af0b-4b05-9a14-21b52698839a/original/as/tariff-guide-ae-gb-en.pdf' -o "$RUNNER_TEMP/guide.pdf"
           cd "$RUNNER_TEMP"
           echo '00bff6f8c45c19abffee3d45952c3ca910f6c0ad97831e5ddeca8af2855b50aa  guide.pdf' | sha256sum --check
+          echo "checked=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: write
+    steps:
+      - name: Record only the public verification result on an isolated branch
+        env:
+          CHECKED: ${{ needs.verify.outputs.checked }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=proof-ups
+          git init -q -b "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin https://github.com/seichris/dubai-trade-agent-plugin.git
+          gh auth setup-git
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            git fetch --depth=1 origin "$branch"
+            git reset --soft FETCH_HEAD
+          fi
+          jq -n --arg checked "$CHECKED" --arg commit "$GITHUB_SHA" --arg run "$GITHUB_RUN_ID" \
+            '{checked:$checked, commit:$commit, run:$run, digest:"00bff6f8c45c19abffee3d45952c3ca910f6c0ad97831e5ddeca8af2855b50aa"}' > check.json
+          git add check.json
+          git commit -qm "Verify ups guide on $CHECKED"
+          git push origin "HEAD:refs/heads/$branch"

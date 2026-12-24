@@ -6,10 +6,14 @@ on:
 permissions: {}
 jobs:
   verify:
+    if: github.repository == 'seichris/dubai-trade-agent-plugin' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 3
+    outputs:
+      checked: ${{ steps.guide.outputs.checked }}
     steps:
       - name: Verify the official PDF against the reviewed edition
+        id: guide
         shell: bash
         run: |
           set -euo pipefail
@@ -17,3 +21,33 @@ jobs:
             'https://www.dhl.com/content/dam/dhl/local/ae/dhl-express/documents/pdf/service_and_rate_guide_ae_en_2026.pdf' -o "$RUNNER_TEMP/guide.pdf"
           cd "$RUNNER_TEMP"
           echo '2cb27bb4e678eabde3dd46da983926718f23f4f53164bf794a879e0e5332154d  guide.pdf' | sha256sum --check
+          echo "checked=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: write
+    steps:
+      - name: Record only the public verification result on an isolated branch
+        env:
+          CHECKED: ${{ needs.verify.outputs.checked }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=proof-dhl
+          git init -q -b "$branch"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin https://github.com/seichris/dubai-trade-agent-plugin.git
+          gh auth setup-git
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            git fetch --depth=1 origin "$branch"
+            git reset --soft FETCH_HEAD
+          fi
+          jq -n --arg checked "$CHECKED" --arg commit "$GITHUB_SHA" --arg run "$GITHUB_RUN_ID" \
+            '{checked:$checked, commit:$commit, run:$run, digest:"2cb27bb4e678eabde3dd46da983926718f23f4f53164bf794a879e0e5332154d"}' > check.json
+          git add check.json
+          git commit -qm "Verify dhl guide on $CHECKED"
+          git push origin "HEAD:refs/heads/$branch"

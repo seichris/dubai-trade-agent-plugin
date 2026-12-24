@@ -1,4 +1,4 @@
-# Dubai Trade Agent · No-code edition
+# Dubai Trade Agent by WEB3 LLC · No-code edition
 
 WEB3 LLC built this conversational toolkit for small hardware brands comparing offers from manufacturers, couriers and warehouses. Try “Walk me through the fictional shipment” or paste a redacted quotation and ask what remains unpriced.
 

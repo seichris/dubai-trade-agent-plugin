@@ -1,9 +1,20 @@
 {
   "name": "dubai-trade-agent",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Compare supplier and freight offers, draft follow-ups and reuse confirmed service prices within a conversation. No-code edition for hardware founders.",
-  "author": {"name": "WEB3 LLC","url":"https://seichris.github.io/dubai-trade-agent-plugin/"},
-  "homepage":"https://seichris.github.io/dubai-trade-agent-plugin/",
-  "repository":"https://github.com/seichris/dubai-trade-agent-plugin",
-  "icon": "./.claude-plugin/icon.png"
+  "author": {
+    "name": "WEB3 LLC",
+    "url": "https://seichris.github.io/dubai-trade-agent-plugin/"
+  },
+  "homepage": "https://seichris.github.io/dubai-trade-agent-plugin/",
+  "repository": "https://github.com/seichris/dubai-trade-agent-plugin",
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Dubai Trade Agent by WEB3 LLC",
+  "keywords": [
+    "logistics",
+    "procurement",
+    "hardware",
+    "quotes"
+  ],
+  "termsOfServiceUrl": "https://seichris.github.io/dubai-trade-agent-plugin/terms.html"
 }

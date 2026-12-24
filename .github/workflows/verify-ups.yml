@@ -1,0 +1,19 @@
+name: Check UPS UAE rate guide
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify the official PDF against the reviewed edition
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-filesize 8000000 --max-time 45 --retry 1 \
+            'https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3Ac02aba6b-af0b-4b05-9a14-21b52698839a/original/as/tariff-guide-ae-gb-en.pdf' -o "$RUNNER_TEMP/guide.pdf"
+          cd "$RUNNER_TEMP"
+          echo '00bff6f8c45c19abffee3d45952c3ca910f6c0ad97831e5ddeca8af2855b50aa  guide.pdf' | sha256sum --check

@@ -1,8 +1,8 @@
 {
- "name":"dubai-trade-agent",
+ "name":"dubai-trade-agent-static-preview",
  "compatibility_date":"2026-03-01",
  "assets":{"directory":"./site","html_handling":"auto-trailing-slash"},
  "triggers":{"crons":[]},
  "preview_urls":false,
- "workers_dev":true
+ "workers_dev":false
 }

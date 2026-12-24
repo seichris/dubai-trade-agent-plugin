@@ -9,7 +9,11 @@
 <div class="copy"><a class="tag" href="#sourcing"><i></i> New &nbsp; · &nbsp; Taobao &amp; AliExpress sourcing &nbsp; →</a>
 <h1>Source in China.<br>Ship from <em>Dubai.</em></h1>
 <p class="intro">An AI agent for hardware founders. Get comparable supplier quotes, spot missing costs and price delivery to Europe and the US.</p>
-<div class="actions"><a href="#sourcing" class="btn">Try a supplier request &nbsp; →</a><a href="#film" class="movie"><span>▷</span> Watch demo</a></div>
+<form id="begin" action="/requests" autocomplete="off">
+<label for="item">What are you sourcing?</label>
+<div><input id="item" maxlength="100" placeholder="Custom mailer boxes"><button>Request quotes →</button></div>
+<small>Review before sending &nbsp; · &nbsp; <a href="/requests#inbox">My requests</a></small>
+</form>
 </div>
 <div class="scene">
 <div class="panel">
@@ -27,8 +31,8 @@
 <div class="band"><div class="wrap"><span>Shenzhen <small>Source &amp; build</small></span><b></b><span>Dubai <small>Test &amp; ship</small></span><b></b><span>EU &amp; US <small>Deliver</small></span></div></div>
 <section class="wrap split block" id="sourcing">
 <div><p class="label">Supplier enquiries</p><h2>One brief.<br><em>Two languages.</em></h2>
-<p>Choose a job and see what a supplier receives. Ask each shop for the same quantities, setup costs and delivery terms.</p><p>Bring listings from Taobao or AliExpress. The plugin tracks each request and the replies you provide. Send manually unless your workspace has a marketplace-approved buyer tool and you approve delivery.</p>
-<a class="more" href="#install">Get the sourcing plugin ↗</a></div>
+<p>Choose a job and see what a supplier receives. Ask each shop for the same quantities, setup costs and delivery terms.</p><p>Submit a brief and come back later. Our team reviews requests and adds supplier replies to your private inbox. Turn on browser alerts to hear when a comparison is ready.</p>
+<a class="more" href="/requests">Start a sourcing request →</a> · <a class="more" href="#film">Watch demo</a></div>
 <div class="work"><div class="worktop"><strong>Request a quote</strong><small>Fictional example</small></div>
 <label>Service<select id="job"><option>Custom mailer boxes</option><option>Laser engraving</option><option>Product inspection</option></select></label>
 <div class="worktop"><strong>Message preview</strong><div id="languages"><button aria-pressed="true" value="zh">中文</button><button value="en">English</button></div></div>
@@ -53,10 +57,10 @@
 <div class="wrap" style="padding-bottom:4rem"><a class="btn" href="rates.html">Explore UAE and international rates ↗</a><p>Compare published rates for China, the UAE, Europe and the US. Check coverage and fees before ordering.</p></div>
 <section class="story" id="story"><div class="wrap split block"><img src="bicino.jpg" width="490" height="871" loading="lazy" alt="The Bicino cycling computer mounted on a bicycle in motion"><div><p class="label">From the founder of Bicino</p><h2>A bike computer started it.</h2><p>Building <a href="https://bicino.com">Bicino</a> taught us how many decisions sit between a working sample and a delivered product. Each new order means checking packaging, shipping and the terms behind each quote.</p>
 <p>Dubai is our base between China and international buyers. Here we can put a sample into the hands of riders from different backgrounds, see what confuses them and improve the next batch before testing overseas.</p><p class="label">Chris &nbsp; / &nbsp; Founder</p></div></div></section>
-<section class="wrap block" id="install"><p class="label">Free prototype &nbsp; / &nbsp; Version 0.4.0</p><h2>Try it with a fictional order</h2>
-<p class="lead">Choose a package for a host that can run Python 3.9 or later. After installation, ask “Run the Dubai Trade Agent guided demo.”</p>
-<div class="actions"><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.4.0/dubai-trade-agent-0.4.0.zip">Claude ZIP <span>↓</span></a><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.4.0/dubai-trade-agent-openai-0.4.0.zip">Codex ZIP <span>↓</span></a><a href="https://github.com/seichris/dubai-trade-agent-plugin#install">Installation guide ↗</a></div>
+<section class="wrap block" id="install"><p class="label">Free prototype &nbsp; / &nbsp; Version 0.5.0</p><h2>Get the sourcing plugin</h2>
+<p class="lead">Choose a package for a host that can run Python 3.9 or later. Ask “Prepare a quote request for 500 custom boxes. Show me before sending.” For an offline example, ask “Run the Dubai Trade Agent guided demo.”</p>
+<div class="actions"><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.5.0/dubai-trade-agent-0.5.0.zip">Claude ZIP <span>↓</span></a><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.5.0/dubai-trade-agent-openai-0.5.0.zip">Codex ZIP <span>↓</span></a><a href="https://github.com/seichris/dubai-trade-agent-plugin#install">Installation guide ↗</a></div>
 <details><summary>Can I use the prototype without an AI account?</summary><p>Yes. The download includes the Python engine and a prepared reading of the synthetic documents. Follow the offline demonstration in the installation guide. Natural language reading requires a compatible host. Individual account and platform features vary.</p></details>
-<details><summary>Will it send messages or place an order?</summary><p>The bundled program works offline. Delivery requires your approval and a separate authorized buyer tool. No orders or payments are made. Review the documents, cargo conditions and charges yourself.</p></details>
+<details><summary>Will it send messages or place an order?</summary><p>Your private comparisons run locally. Submitting a sourcing request shares your approved brief with WEB3 LLC for supplier enquiries. No orders or payments are made. Review the documents, cargo conditions and charges yourself.</p></details>
 <details><summary>How does the comparison work?</summary><p>The model reads the supplied material. Python checks figures against the reading and totals confirmed charges. Missing evidence stays open. It cannot certify customs rules, taxes or dangerous goods acceptance.</p></details></section></main>
 <footer><div class="wrap"><strong>Dubai Trade Agent</strong> <span>WEB3 LLC</span> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin/issues">Support</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin">GitHub</a></div><p class="wrap">Independent software. No affiliation with Dubai Trade, Dubai Customs or Dubai Chambers.</p></footer></body></html>

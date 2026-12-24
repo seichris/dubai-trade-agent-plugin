@@ -57,3 +57,13 @@ footer{padding:42px 0;border-top:1px solid var(--line);font-size:14px}footer div
 @media(max-width:540px){header{padding-top:14px}nav.wrap{padding:8px 8px 8px 13px;gap:6px;width:94%}.brand{font-size:16px;gap:7px}.brand img{width:28px;height:28px}nav .btn{padding:11px 13px;font-size:12px}.grid{padding-top:76px;margin-top:-76px}.hero{padding-top:48px;gap:22px}.copy .intro{font-size:17px}.hero h1{font-size:10.4vw;margin:22px 0 16px}.tag{font-size:12px}.copy .actions{gap:8px;margin-top:23px}.copy .actions>*{font-size:13px;padding:13px 11px}.panel{width:100%}.scene{min-height:435px}.note{padding:12px;font-size:13px;right:-6px;bottom:0}.note small{font-size:12px}.inside{padding:14px}.picks select{padding:7px 4px;font-size:12px}#weights button{font-size:12px;padding:7px}.heading strong{font-size:16px}.panel{font-size:13px}.band span{font-size:16px}.band small{font-size:12px}.band>div{gap:8px;padding:20px 0}.desk,.work{padding:15px}.desk aside{padding:18px}td,th{padding:9px 4px;font-size:13px}.work p{min-height:0}.worktop{font-size:14px}footer div{gap:12px}.legal h1{font-size:42px}}
 @media(max-width:380px){.scene{min-height:490px}.picks{gap:9px;justify-content:center}.picks select{width:100%}.actions{flex-direction:column}.brand{font-size:14px}.note{right:0}.tag{font-size:11px}nav .btn{padding:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+#begin{margin-top:28px;max-width:480px}
+#begin label{display:block;font-weight:500;letter-spacing:-.02em}
+#begin div{display:flex;gap:6px;border:1px solid #d5dbef;box-shadow:0 6px 20px #2c43830b;background:white;border-radius:16px;padding:6px;margin:9px 0}
+#begin div:focus-within{border-color:var(--blue)}
+#begin input{min-width:0;flex:1;background:transparent;border:none;padding:10px;font-size:16px;outline:none}
+#begin small{color:var(--muted);font-size:14px}
+#begin a{color:var(--blue)}
+@media(max-width:880px){#begin{margin-inline:auto}}
+@media(max-width:520px){#begin div{flex-direction:column}#begin input{flex:auto}}

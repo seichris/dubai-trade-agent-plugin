@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sourcing requests · Dubai Trade Agent</title><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/inbox.css"></head>
+<body><header><nav class="wrap"><a class="brand" href="/"><img src="/mark.svg" width="34" height="34" alt="">Dubai Trade Agent</a><button id="switch" class="btn">My requests</button></nav></header>
+<main class="wrap portal">
+<div id="feedback" role="status" hidden></div>
+<section id="new" class="request-layout">
+<div><p class="label">Sourcing requests</p><h1>One brief.<br><em>Quotes later.</em></h1>
+<p>Tell us what you need. We’ll review your request and post supplier replies to a private inbox. You can close the page while you wait.</p>
+<ol class="path"><li>Describe the job</li><li>Review what you’ll share</li><li>Save your private link</li></ol>
+<p class="fine">No marketplace login or purchase required. Supplier availability and response times vary.</p></div>
+<form id="request" class="sheet">
+<div id="fields"><h2>What are you sourcing?</h2>
+<div class="inline"><label>Category<select name="kind"><option>Packaging</option><option>Product</option><option>Service</option><option>Freight</option></select></label>
+<label>Item or service<input name="item" required maxlength="100" placeholder="Custom mailer boxes"></label></div>
+<label>Specifications<textarea name="spec" required minlength="8" maxlength="2000" rows="4" placeholder="140 × 100 × 55 mm inside, kraft E-flute, one-colour logo. Include setup and shipping."></textarea></label>
+<label>Quantities <small>Up to six, separated by commas. Include the unit in your specifications.</small><input name="quantities" required maxlength="70" placeholder="100, 500, 1000"></label>
+<div class="inline"><label>Delivery city &amp; country<input name="city" required maxlength="100" placeholder="Shenzhen, China"></label><label>When do you need it?<input name="deadline" required maxlength="80" placeholder="Within 3 weeks"></label></div>
+<p class="fine">Leave out names, contact details, credentials, confidential documents and exact addresses.</p>
+<button type="submit">Review request →</button></div>
+<div id="review" hidden><h2>Review your request</h2><div id="preview"></div>
+<label class="consent"><input type="checkbox" id="consent"><span>I authorize WEB3 LLC to store this brief for up to 90 days and share these specifications with relevant suppliers to request quotes. I’ve read the <a href="/privacy" target="_blank" rel="noopener">privacy notice</a>.</span></label>
+<div class="buttons"><button type="button" class="movie" id="edit">Edit</button><button type="submit" id="submit">Submit request →</button></div></div>
+</form></section>
+<section id="inbox" hidden><p class="label">Private inbox</p><h1>My requests</h1><p>Saved in this browser. Use your private link to open a request on another device.</p>
+<div id="list"></div><button id="another">New sourcing request →</button></section>
+<section id="detail" hidden><button class="back" id="return">← All requests</button><div id="content"></div>
+<div class="sheet"><h2>Keep your private link</h2>
+<p>Anyone with this link can read or delete this request. Save it privately. We can’t recover a lost link.</p>
+<div class="buttons"><button id="copy">Copy private link</button><button class="movie" id="push">Enable browser alerts</button></div>
+<input id="manual" readonly hidden aria-label="Private link">
+<p class="fine" id="alerts"></p>
+<details><summary>Privacy and removal</summary><p class="fine" id="expires"></p><button class="movie" id="forget">Forget on this device</button> <button class="danger" id="erase">Delete request</button></details></div>
+</section>
+</main><script type="module" src="/requests.js"></script><footer class="wrap"><div>WEB3 LLC <a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/rates">Public rates</a></div></footer></body></html>

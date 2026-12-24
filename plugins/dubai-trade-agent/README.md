@@ -1,6 +1,8 @@
-# Dubai Trade Agent
+# JeebLana
 
-Dubai Trade Agent by WEB3 LLC helps hardware founders manage a shipment, from choosing suppliers to deciding between freight offers. It reads the quotes you give it and shows which offers cover the whole journey, what each one costs and what still needs an answer.
+Formerly Dubai Trade Agent. The plugin identifier stays `dubai-trade-agent` so existing installations and workspaces continue to work. Use [Ask JeebLana](https://dubai-trade-agent.wimyz8pp.workers.dev/ask) for dated public prices. No supplier is contacted by a rate lookup.
+
+JeebLana by WEB3 LLC helps hardware founders manage a shipment, from choosing suppliers to deciding between freight offers. It reads the quotes you give it and shows which offers cover the whole journey, what each one costs and what still needs an answer.
 
 ## What you can ask
 

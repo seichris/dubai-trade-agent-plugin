@@ -36,6 +36,10 @@ export function offers(data){
  for(const r of data.replies){
   const card=node("article",null,"offer");
   card.append(node("strong",r.supplier),node("p",r.quantity.toLocaleString("en-US")+" units · "+(r.amount?r.currency+" "+r.amount+" total":"Total unconfirmed"),"label"),node("p",r.terms));
+  if(r.amount&&r.quantity>1){
+   const per=(Number(r.amount)/r.quantity).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:4});
+   card.append(node("small","Known costs per unit ≈ "+r.currency+" "+per+" · excludes unconfirmed charges"));
+  }
   block.append(card);
  }
  block.append(node("small","Confirm the terms and remaining costs before ordering. No purchase has been made."));

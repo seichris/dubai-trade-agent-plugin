@@ -1,4 +1,6 @@
-# Dubai Trade Agent
+# JeebLana
+
+Formerly Dubai Trade Agent. The plugin identifier stays `dubai-trade-agent` for compatibility. The directory edition may still show the original name. [Ask JeebLana](https://dubai-trade-agent.wimyz8pp.workers.dev/ask) for sourced public prices or prepare a custom brief. Lookups and quote requests are free during the pilot. Supplier and carrier charges are separate.
 
 A free prototype from WEB3 LLC for hardware founders building in China, testing in Dubai and selling internationally. Check figures against the wording of a quote. Separate complete offers from missing charges, draft follow-ups and update the decision after a new reply.
 
@@ -24,7 +26,7 @@ codex plugin add dubai-trade-agent@web3-hardware
 
 **ZIP** — Where your workspace supports custom plugin uploads, choose the Claude ZIP for Claude or the OpenAI ZIP for a compatible OpenAI host. These are direct downloads. Directory availability depends on platform review and workspace settings.
 
-Start a new session and ask “Run the Dubai Trade Agent guided demo.” Try “Use the fictional box offers to compare 100 and 500 units.” Use a fresh folder for examples.
+Start a new session and ask “Run the JeebLana guided demo.” Try “Use the fictional box offers to compare 100 and 500 units.” Use a fresh folder for examples.
 
 ## Request quotes from the sourcing team
 

@@ -7,7 +7,7 @@
     {
       "name": "dubai-trade-agent",
       "source": "./plugins/dubai-trade-agent",
-      "description": "Compare quotes for a hardware shipment."
+      "description": "JeebLana helps hardware founders compare quotes and request supplier pricing."
     }
   ],
   "metadata": {

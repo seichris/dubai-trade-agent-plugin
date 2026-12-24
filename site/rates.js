@@ -1,5 +1,5 @@
 "use strict";
-const endpoint="https://dubai-trade-public-rates.wimyz8pp.workers.dev/catalogue";
+const endpoint="/api/catalogue";
 const $=id=>document.getElementById(id);
 const labels={all:"All rates","cn-dubai":"China → Dubai","dubai-eu":"Dubai → EU","dubai-us":"Dubai → US",courier:"UAE couriers",boxes:"Packaging",warehouse:"Storage",fulfilment:"Fulfilment"};
 const section=r=>r.lane==="uae"?r.category:r.lane;

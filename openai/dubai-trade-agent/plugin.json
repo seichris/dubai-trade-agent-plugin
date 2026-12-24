@@ -1,6 +1,6 @@
 {
   "name": "dubai-trade-agent",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Submit a sourcing request to WEB3 LLC with approval, check replies, draft bilingual inquiries and compare hardware and freight quotes. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply.",
   "author": {
     "name": "WEB3 LLC",
@@ -19,7 +19,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Dubai Trade Agent",
+        "displayName": "JeebLana",
         "developerName": "WEB3 LLC",
         "shortDescription": "Compare hardware and freight quotes",
         "longDescription": "Submit a sourcing request to WEB3 LLC with approval, check replies, draft bilingual inquiries and compare hardware and freight quotes. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply. Use your own documents or try a fictional shipment from Shenzhen through Dubai. The bundled Python scripts run in your workspace. The optional request-quotes skill sends the reviewed brief to WEB3 LLC by HTTPS after consent and checks your private inbox.",

@@ -83,10 +83,10 @@ function renderPrices(){
 }
 toggle('weights',value=>{mass=Number(value);renderPrices()});
 el('destination').onchange=renderPrices;
-fetch("https://dubai-trade-public-rates.wimyz8pp.workers.dev/",{credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(12000)})
+fetch("/api/rates",{credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(12000)})
   .then(r=>r.json()).then(data=>{catalog=data.rates;renderPrices()}).catch(()=>{catalog=[];renderPrices()});
 
 // Pass the draft within this tab. The URL and the initial HTTP request contain no specifications.
 el('begin').onsubmit=()=>{
-  try{sessionStorage.setItem('sourcingItem', el('item').value.trim())}catch{}
+  try{sessionStorage.setItem('jeeb.question', el('item').value.trim())}catch{}
 };

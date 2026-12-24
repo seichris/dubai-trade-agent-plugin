@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dubai Trade Agent engine. Local files only: no network, no sending, no booking."""
+"""JeebLana engine. Local files only: no network, no sending, no booking."""
 
 from __future__ import annotations
 

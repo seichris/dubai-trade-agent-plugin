@@ -24,7 +24,7 @@ def api(route, key, payload):
         raise ValueError("Invalid operation")
     request = urllib.request.Request(HOST+"/api/"+route, data=json.dumps(payload).encode(),
         headers={"Authorization":"Bearer "+key, "Content-Type":"application/json",
-                 "User-Agent":"DubaiTradeAgent/0.5.0"})
+                 "User-Agent":"JeebLana/0.5.1"})
     context = ssl.create_default_context()
     if not context.get_ca_certs():
         try:

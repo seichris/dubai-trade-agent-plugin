@@ -1,6 +1,6 @@
 ---
 name: try-demo
-description: Run the synthetic Dubai Trade Agent demo, in which 500 bike computers go from Shenzhen to Rotterdam via Dubai with three freight quotes and one reply. Use when someone asks to try, test, show or demonstrate this plugin.
+description: Run the synthetic JeebLana demo, in which 500 bike computers go from Shenzhen to Rotterdam via Dubai with three freight quotes and one reply. Use when someone asks to try, test, show or demonstrate this plugin.
 ---
 
 Before running commands, substitute the absolute directory containing this SKILL.md for SKILL_DIRECTORY. Quote all file paths.

@@ -13,7 +13,7 @@ function screen(name){
  history.replaceState({screen:name},"",location.pathname);
  for(const n of ["new","inbox","detail"])$(n).hidden=n!==name;
  $("switch").textContent=name==="inbox"?"New request":"My requests";
- document.title=({new:"Request quotes",inbox:"Private inbox",detail:"Sourcing update"})[name]+" · Dubai Trade Agent";
+ document.title=({new:"Request quotes",inbox:"Private inbox",detail:"Sourcing update"})[name]+" · JeebLana";
  flash();window.scrollTo(0,0);
 }
 function start(){current="";last=null;screen("new")}
@@ -133,6 +133,14 @@ if(fragment)history.replaceState(null,"",location.pathname);
 let saved="";
 try{
  if(history.state?.screen==="detail")saved=localStorage.getItem(prefix+history.state.id);
+ const transfer=sessionStorage.getItem("jeeb.brief");
+ sessionStorage.removeItem("jeeb.brief");
+ if(transfer&&!fragment&&!saved){
+  const prefill=JSON.parse(transfer);
+  for(const field of ["item","spec","quantities","kind"]){
+   if(typeof prefill[field]==="string")$("request").elements.namedItem(field).value=prefill[field];
+  }
+ }
  const item=sessionStorage.getItem("sourcingItem");
  sessionStorage.removeItem("sourcingItem");
  if(item&&!fragment&&!saved)$("request").elements.namedItem("item").value=item.slice(0,100);

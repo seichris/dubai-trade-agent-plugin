@@ -1,18 +1,18 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dubai Trade Agent · Procurement for hardware founders</title>
-<meta name="description" content="Compare factory and freight offers, catch missing fees and keep a private rate book. A free plugin for hardware teams building in China and selling from Dubai.">
+<title>JeebLana · Procurement for hardware founders</title>
+<meta name="description" content="Check dated shipping, packaging and storage prices instantly. Request custom quotes from China and compare replies in a private inbox.">
 <link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
 <body>
-<header><nav class="wrap"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="">Dubai Trade Agent</a><a href="#sourcing">Sourcing</a><a href="rates.html">Rates</a><a href="#story">Our story</a><a class="btn" href="#install">Get the plugin &nbsp; ↗</a></nav></header>
+<header><nav class="wrap"><a class="brand" href="./"><img src="mark.svg" width="34" height="34" alt="">JeebLana</a><a href="/ask">Ask JeebLana</a><a href="rates.html">Rates</a><a href="#story">Our story</a><a class="btn" href="#install">Get the plugin &nbsp; ↗</a></nav></header>
 <main><div class="grid"><section class="wrap hero">
 <div class="copy"><a class="tag" href="#sourcing"><i></i> New &nbsp; · &nbsp; Taobao &amp; AliExpress sourcing &nbsp; →</a>
 <h1>Source in China.<br>Ship from <em>Dubai.</em></h1>
-<p class="intro">An AI agent for hardware founders. Get comparable supplier quotes, spot missing costs and price delivery to Europe and the US.</p>
-<form id="begin" action="/requests" autocomplete="off">
-<label for="item">What are you sourcing?</label>
-<div><input id="item" maxlength="100" placeholder="Custom mailer boxes"><button>Request quotes →</button></div>
-<small>Review before sending &nbsp; · &nbsp; <a href="/requests#inbox">My requests</a></small>
+<p class="intro">Get shipping and packaging prices with sources. For custom work, send one brief and see supplier replies in your private inbox.</p>
+<form id="begin" action="/ask" autocomplete="off">
+<label for="item">Ask about a price or a supplier</label>
+<div><input id="item" maxlength="500" placeholder="Ship 250 g to Germany"><button>Ask JeebLana →</button></div>
+<small><a href="/requests">Request quotes</a> &nbsp; · &nbsp; <a href="/requests#inbox">My requests</a></small>
 </form>
 </div>
 <div class="scene">
@@ -57,10 +57,11 @@
 <div class="wrap" style="padding-bottom:4rem"><a class="btn" href="rates.html">Explore UAE and international rates ↗</a><p>Compare published rates for China, the UAE, Europe and the US. Check coverage and fees before ordering.</p></div>
 <section class="story" id="story"><div class="wrap split block"><img src="bicino.jpg" width="490" height="871" loading="lazy" alt="The Bicino cycling computer mounted on a bicycle in motion"><div><p class="label">From the founder of Bicino</p><h2>A bike computer started it.</h2><p>Building <a href="https://bicino.com">Bicino</a> taught us how many decisions sit between a working sample and a delivered product. Each new order means checking packaging, shipping and the terms behind each quote.</p>
 <p>Dubai is our base between China and international buyers. Here we can put a sample into the hands of riders from different backgrounds, see what confuses them and improve the next batch before testing overseas.</p><p class="label">Chris &nbsp; / &nbsp; Founder</p></div></div></section>
-<section class="wrap block" id="install"><p class="label">Free prototype &nbsp; / &nbsp; Version 0.5.0</p><h2>Get the sourcing plugin</h2>
-<p class="lead">Choose a package for a host that can run Python 3.9 or later. Ask “Prepare a quote request for 500 custom boxes. Show me before sending.” For an offline example, ask “Run the Dubai Trade Agent guided demo.”</p>
-<div class="actions"><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.5.0/dubai-trade-agent-0.5.0.zip">Claude ZIP <span>↓</span></a><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.5.0/dubai-trade-agent-openai-0.5.0.zip">Codex ZIP <span>↓</span></a><a href="https://github.com/seichris/dubai-trade-agent-plugin#install">Installation guide ↗</a></div>
+<section class="wrap block" id="install"><p class="label">Free prototype &nbsp; / &nbsp; Version 0.5.1</p><h2>Get JeebLana</h2>
+<p class="lead">Previously Dubai Trade Agent. Choose a package for a host that can run Python 3.9 or later. Ask “Prepare a quote request for 500 custom boxes. Show me before sending.” For an offline example, ask “Run the JeebLana guided demo.”</p>
+<div class="actions"><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.5.1/dubai-trade-agent-0.5.1.zip">Claude ZIP <span>↓</span></a><a class="btn" href="https://github.com/seichris/dubai-trade-agent-plugin/releases/download/v0.5.1/dubai-trade-agent-openai-0.5.1.zip">Codex ZIP <span>↓</span></a><a href="https://github.com/seichris/dubai-trade-agent-plugin#install">Installation guide ↗</a></div>
+<details><summary>What does JeebLana charge?</summary><p>Public lookups and quote requests are free during the pilot. We show provider prices in their original units and flag missing charges. JeebLana adds no markup and takes no payments. You decide whether to order directly.</p></details>
 <details><summary>Can I use the prototype without an AI account?</summary><p>Yes. The download includes the Python engine and a prepared reading of the synthetic documents. Follow the offline demonstration in the installation guide. Natural language reading requires a compatible host. Individual account and platform features vary.</p></details>
 <details><summary>Will it send messages or place an order?</summary><p>Your private comparisons run locally. Submitting a sourcing request shares your approved brief with WEB3 LLC for supplier enquiries. No orders or payments are made. Review the documents, cargo conditions and charges yourself.</p></details>
 <details><summary>How does the comparison work?</summary><p>The model reads the supplied material. Python checks figures against the reading and totals confirmed charges. Missing evidence stays open. It cannot certify customs rules, taxes or dangerous goods acceptance.</p></details></section></main>
-<footer><div class="wrap"><strong>Dubai Trade Agent</strong> <span>WEB3 LLC</span> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin/issues">Support</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin">GitHub</a></div><p class="wrap">Independent software. No affiliation with Dubai Trade, Dubai Customs or Dubai Chambers.</p></footer></body></html>
+<footer><div class="wrap"><strong>JeebLana</strong> <span>WEB3 LLC</span> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin/issues">Support</a> <a href="https://github.com/seichris/dubai-trade-agent-plugin">GitHub</a></div><p class="wrap">Independent software. No affiliation with Dubai Trade, Dubai Customs or Dubai Chambers.</p></footer></body></html>

@@ -1,7 +1,7 @@
 self.addEventListener("push",event=>{
  const id=event.data?.json()?.id;
  if(!/^[a-f0-9]{24}$/.test(id))return;
- event.waitUntil(self.registration.showNotification("Dubai Trade Agent",{
+ event.waitUntil(self.registration.showNotification("JeebLana",{
   body:"Your sourcing update is ready. Open your private inbox.",tag:"sourcing-"+id,icon:"/mark.svg"
  }));
 });

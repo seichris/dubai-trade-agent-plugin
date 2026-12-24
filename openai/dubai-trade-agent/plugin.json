@@ -1,0 +1,44 @@
+{
+  "name": "dubai-trade-agent",
+  "version": "0.3.0",
+  "description": "Compare supplier and shipping quotes for a hardware launch. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply.",
+  "author": {
+    "name": "WEB3 LLC",
+    "url": "https://seichris.github.io/dubai-trade-agent-plugin/"
+  },
+  "keywords": [
+    "freight",
+    "importing",
+    "quotes",
+    "sourcing",
+    "logistics"
+  ],
+  "homepage": "https://seichris.github.io/dubai-trade-agent-plugin/",
+  "repository": "https://github.com/seichris/dubai-trade-agent-plugin",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dubai Trade Agent",
+        "developerName": "WEB3 LLC",
+        "shortDescription": "Compare hardware and freight quotes",
+        "longDescription": "Compare supplier and shipping quotes for a hardware launch. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply. Use your own documents or try a fictional shipment from Shenzhen through Dubai. The bundled Python scripts run in your workspace. You review and send any requests yourself.",
+        "category": "Productivity",
+        "websiteURL": "https://seichris.github.io/dubai-trade-agent-plugin/",
+        "privacyPolicyURL": "https://seichris.github.io/dubai-trade-agent-plugin/privacy.html",
+        "termsOfServiceURL": "https://seichris.github.io/dubai-trade-agent-plugin/terms.html",
+        "supportURL": "https://github.com/seichris/dubai-trade-agent-plugin/issues",
+        "defaultPrompt": [
+          "Run the guided shipment demo.",
+          "Compare these freight quotes for missing charges.",
+          "Show how box prices change with quantity using fictional offers."
+        ],
+        "brandColor": "#175949",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png",
+        "composerIconDark": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      }
+    }
+  }
+}

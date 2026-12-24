@@ -1,0 +1,24 @@
+From: Mia Chen <mia@northway.example>
+To: Lumen Labs <buying@lumenlabs.example>
+Date: Mon, 4 Jan 2027 10:00:00 +0800
+Subject: Re: Parcel rates for a bike light
+
+Hello, please see our parcel prices below.
+
+Destination | Chargeable Weight | Freight (RMB) | Channel | Transit Time | Terms
+France | 0.5 kg | 123.00 | Blue Line | 4–6 business days | DDP
+Germany | 0.5 kg | 118.50 | Blue Line | 4–6 business days | DDP
+United Kingdom | 0.5 kg | 109.00 | Blue Line | 5–7 business days | DDP
+
+Supplier note
+Minimum chargeable weight: 0.5 kg.
+Transit time counts from the day after we receive the goods in our warehouse.
+Declared value must not exceed 150 EUR per parcel.
+
+On Sun, 3 Jan 2027 at 09:00, Lumen Labs <buying@lumenlabs.example> wrote:
+> 1. Is pickup in Shenzhen included?
+Yes, pickup in Shenzhen is included.
+> 2. Do you accept a product with a built-in lithium battery (2500 mAh, 3.7 V, UN3481)?
+Yes, we accept UN3481 products with built-in batteries.
+> 3. Can you ship to Australia for 80 RMB?
+Not at the moment.

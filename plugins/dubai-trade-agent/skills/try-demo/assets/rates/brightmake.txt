@@ -1,0 +1,13 @@
+From: Leo <leo@brightmake.example>
+Date: Wed, 6 Jan 2027 09:30:00 +0800
+Subject: Re: RFQ bike light
+
+Turnkey solution for your bike light:
+Unit price USD 11.20-12.80/pc for 500-999 pcs, EXW Shenzhen.
+Unit price USD 10.10-11.40/pc for 1000+ pcs, EXW Shenzhen.
+The price includes PCBA, enclosure, assembly and a 2000 mAh battery.
+Packaging and certification are not included.
+Tooling: USD 3,500 one-time.
+Custom colour box: minimum 1000 pcs.
+Production time is 25-30 days after sample approval.
+Preliminary manual assembly cost of the handlebar mount for 200 units is approximately USD 400-500 in total.

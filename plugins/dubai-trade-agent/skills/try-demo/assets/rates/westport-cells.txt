@@ -1,0 +1,13 @@
+Westport Express, rate card export
+
+Sheet: Air
+A3 Country | C3 Freight (EUR/kg) | D3 Handling fee (EUR/parcel) | E3 Transit
+A5 France | C5 9.80 | D5 4.10 | E5 5-8 days
+A6 Germany | C6 9.20 | D6 3.90 | E6 5-8 days
+A7 United Kingdom | C7 10.40 | D7 4.30 | E7 6-9 days
+
+Notes from Westport:
+Delivery DAP to the door. Import duties and VAT are not included.
+A peak surcharge of 8% applies.
+Branded products need an authorization letter.
+General cargo only. Please ask about batteries.

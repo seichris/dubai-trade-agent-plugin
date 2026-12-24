@@ -1,0 +1,38 @@
+{
+  "about": "Synthetic supplier profiles for the sourcing demo. The companies do not exist.",
+  "criteria": {
+    "supplier": [
+      {"id": "moq", "label": "Minimum order of 500 units or fewer", "must": true},
+      {"id": "battery-tests", "label": "UN 38.3 test summary for the battery", "must": true},
+      {"id": "experience", "label": "Has made bike computers before", "must": false}
+    ]
+  },
+  "suppliers": [
+    {
+      "id": "S1", "name": "Example Meridian Electronics",
+      "profile": "Example Meridian Electronics builds GPS bike computers in Shenzhen.\nMinimum order 300 units.\nUN 38.3 test summary available for every battery pack.",
+      "assessments": [
+        {"criterion": "moq", "status": "met", "evidence": "Minimum order 300 units."},
+        {"criterion": "battery-tests", "status": "met", "evidence": "UN 38.3 test summary available for every battery pack."},
+        {"criterion": "experience", "status": "met", "evidence": "builds GPS bike computers in Shenzhen"}
+      ]
+    },
+    {
+      "id": "S2", "name": "Example Harbour Devices",
+      "profile": "Example Harbour Devices assembles handheld electronics.\nOrders from 500 units.\nWe work with certified battery cells.",
+      "assessments": [
+        {"criterion": "moq", "status": "met", "evidence": "Orders from 500 units."},
+        {"criterion": "battery-tests", "status": "unclear", "evidence": "We work with certified battery cells."}
+      ]
+    },
+    {
+      "id": "S3", "name": "Example Lotus Instruments",
+      "profile": "Example Lotus Instruments makes cycling displays.\nMinimum order 5,000 units.\nUN 38.3 test summary on file.",
+      "assessments": [
+        {"criterion": "moq", "status": "not_met", "evidence": "Minimum order 5,000 units."},
+        {"criterion": "battery-tests", "status": "met", "evidence": "UN 38.3 test summary on file."},
+        {"criterion": "experience", "status": "met", "evidence": "makes cycling displays"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "request": "Compare door-to-door freight for 500 bike computers with installed lithium batteries from our Shenzhen factory via Dubai to a Rotterdam warehouse. Include the Dubai transfer. Compare freight only, excluding duties and taxes. Confirm acceptance of the specified cargo on both legs.",
+  "quotes": [
+    {
+      "id": "A",
+      "text": "USD 840 from the Shenzhen factory to the Dubai terminal in 3 days. We accept these devices with installed batteries for this leg. Service ends at the terminal."
+    },
+    {
+      "id": "B",
+      "text": "Shenzhen factory to Dubai USD 990. Dubai to Rotterdam warehouse USD 1,110. Allow 8 days overall. Dubai transfer charged separately at a rate to be confirmed. Devices with installed batteries accepted on both legs."
+    },
+    {
+      "id": "C",
+      "text": "USD 2,350 from the Shenzhen factory to your Rotterdam warehouse via Dubai, including the transfer. Transit time 7 days. Standard cargo rates apply."
+    }
+  ],
+  "replies": [
+    {
+      "id": "B1",
+      "quote": "B",
+      "text": "The Dubai transfer will cost USD 320 for this shipment. All other terms remain unchanged."
+    }
+  ]
+}

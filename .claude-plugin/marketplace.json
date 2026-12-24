@@ -1,0 +1,16 @@
+{
+  "name": "web3-hardware",
+  "owner": {
+    "name": "WEB3 LLC"
+  },
+  "plugins": [
+    {
+      "name": "dubai-trade-agent",
+      "source": "./plugins/dubai-trade-agent",
+      "description": "Compare quotes for a hardware shipment."
+    }
+  ],
+  "metadata": {
+    "description": "Software for hardware founders comparing factory and freight offers."
+  }
+}

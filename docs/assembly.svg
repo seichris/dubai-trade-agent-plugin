@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 640" fill="none">
+<defs>
+<pattern id="grid" width="60" height="34.64" patternUnits="userSpaceOnUse"><path d="M0 0 60 34.64M60 0 0 34.64" stroke="#86a695" stroke-width=".58" opacity=".38"/></pattern>
+<pattern id="foam" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r="1" fill="#93b3a5" opacity=".45"/></pattern>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#446a60"/><stop offset=".48" stop-color="#142f2b"/><stop offset=".49" stop-color="#102623"/><stop offset="1" stop-color="#224b3f"/></linearGradient>
+<linearGradient id="al"><stop stop-color="#1b4236"/><stop offset=".18" stop-color="#779088"/><stop offset=".42" stop-color="#365347"/><stop offset=".87" stop-color="#102821"/><stop offset="1" stop-color="#586f68"/></linearGradient>
+<linearGradient id="paper" x2=".15" y2="1"><stop stop-color="#ffe2ad"/><stop offset="1" stop-color="#dda264"/></linearGradient>
+<filter id="shadow" x="-80%" y="-100%" width="260%" height="350%"><feGaussianBlur stdDeviation="13"/></filter>
+<g id="chip"><path d="M-29 -21H29V22H-29Z" fill="#172b27" stroke="#9cbbb0" stroke-width="2"/><path d="M-24 -24h48M-24 25h48" stroke="#ebcf96" stroke-width="7" stroke-dasharray="3 4"/><circle cx="-19" cy="-11" r="2" fill="#ddd"/></g>
+</defs>
+<rect width="690" height="640" fill="url(#grid)"/>
+<path d="m95 459 241 138 252-136-248-110Z" fill="#192d24" opacity=".25" filter="url(#shadow)"/>
+<g stroke="#483e2c" stroke-width="1.5" stroke-linejoin="round">
+<path d="M116 352 341 228 568 352 343 481Z" fill="#b57f48"/>
+<path d="M116 352 343 481 343 594 116 466Z" fill="url(#paper)"/><path d="m343 481 225-129v114L343 594Z" fill="#bf854c"/>
+<path d="M116 352 32 285 257 161 341 228Z" fill="#ffe2ab"/>
+<path d="m341 228 225 126 86-68-226-125Z" fill="#efd2a1"/>
+<path d="m116 352 225-124 227 124-225 129Z" fill="#a16f41"/>
+<path d="m142 352 199-110 202 110-200 114Z" fill="#324841"/>
+<path d="m142 352 199-110 202 110-200 114Z" fill="url(#foam)"/>
+<ellipse cx="343" cy="351" rx="126" ry="70" fill="#091e18"/>
+<path d="M116 352 343 481 270 521 44 390Z" fill="#ffdfa8"/><path d="m343 481 225-129 87 30-226 132Z" fill="#f3bf80"/></g>
+<g transform="matrix(1 .56 0 1 152 458)" fill="#503e27"><rect width="89" height="21" fill="#fcedcc"/><path d="M6 3H83" stroke="#503e27" stroke-width="13" stroke-dasharray="2 3 6 1 3 2 4 3" transform="translate(0 7)"/></g>
+<g stroke="#28594a" stroke-dasharray="4 6" opacity=".7"><path d="M205 102V344M481 102V344M343 172V340"/></g>
+<path d="M211 275v24a132 72 0 0 0 264 0v-24" fill="url(#al)"/><ellipse cx="343" cy="275" rx="132" ry="72" fill="#6c8276" stroke="#1b362b" stroke-width="3"/><ellipse cx="343" cy="273" rx="115" ry="60" fill="#bcc5ba"/><path d="m283 254 52-28 79 42-49 32Z" fill="#293e36"/>
+<ellipse cx="343" cy="219" rx="124" ry="65" filter="url(#shadow)" fill="#172923" opacity=".45"/>
+<g transform="translate(343 197) scale(1 .54) rotate(30)">
+<circle cy="9" r="127" fill="#173627"/><circle r="127" fill="#087558" stroke="#a3d8a1" stroke-width="3"/>
+<circle r="116" stroke="#7ab38e" stroke-width="7" stroke-dasharray="2 6"/>
+<path d="M-106 0h41l17 21h53l26 33v45M100-34H45L22-10v-59l-31-9H-70M-92 43h38l29 39h41M58-80 32-64H-43L-60-45M70 69v-74l26-17" stroke="#f0c881" stroke-width="3"/>
+<use href="#chip" transform="translate(-10 -2) scale(1.3)"/><use href="#chip" transform="translate(66 22) rotate(90) scale(.8)"/>
+<use href="#chip" transform="translate(-67 -40) scale(.66)"/><path d="M-38 78H23" stroke="#faf5e7" stroke-width="22" stroke-dasharray="8 5"/>
+<g fill="#e9b86b"><circle cx="40" cy="-82" r="9"/><circle cx="88" cy="-36" r="8"/><circle cx="-91" cy="42" r="8"/></g></g>
+<path d="M205 88v22a138 74 0 0 0 276 0V88" fill="url(#al)"/><ellipse cx="343" cy="88" rx="138" ry="74" fill="#14231f" stroke="#60877c" stroke-width="3"/>
+<ellipse cx="343" cy="88" rx="124" ry="65" fill="url(#glass)" stroke="#648a7c"/>
+<g transform="matrix(.86 .47 -.87 .48 345 86)"><path d="M-78 31h58L0 9v-53l41-34" stroke="#cafa92" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/><circle cx="-78" cy="31" r="11" fill="#fff"/><path d="m22-79 32-15-9 29Z" fill="#cafa92"/><text x="20" y="46" font-family="Arial" font-size="35" font-weight="bold" fill="#ecfbe9">24.7</text></g>
+<g stroke="#325649" stroke-width="1.5"><path d="M212 87H64v35"/><path d="M461 207h99l35-39h64"/><path d="M449 543h196v29"/></g>
+<g font-family="monospace" font-size="15" font-weight="bold" fill="#143d31"><text x="18" y="144">DISPLAY</text><text x="565" y="158">PCB</text><text x="533" y="598">CUSTOM BOX</text><circle cx="212" cy="87" r="5"/><circle cx="461" cy="207" r="5"/><circle cx="449" cy="543" r="5"/></g></svg>

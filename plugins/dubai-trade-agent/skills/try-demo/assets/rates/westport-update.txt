@@ -1,0 +1,11 @@
+From: Westport Express <rates@westport.example>
+Date: Thu, 7 Jan 2027 09:00:00 +0000
+Subject: Revised offer
+
+These revised rates replace our rate card for Germany:
+Germany: EUR 8.90/kg + handling fee EUR 3.90 per parcel, DDP.
+Transit time 5-8 business days from pickup.
+The peak surcharge is 8% of the freight.
+Pickup in Shenzhen is included. Minimum chargeable weight 0.1 kg.
+We accept products with built-in batteries.
+Goods with your own brand are accepted.

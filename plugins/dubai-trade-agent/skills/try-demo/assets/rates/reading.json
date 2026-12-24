@@ -1,0 +1,602 @@
+{
+ "id": "demo-bike-light",
+ "title": "Bike light: parcel rates to four countries",
+ "synthetic": true,
+ "checked": true,
+ "currency": "CNY",
+ "fx": {
+  "EUR": {
+   "rate": "7.80",
+   "as_of": "2027-01-06",
+   "source": "Example rate"
+  }
+ },
+ "owner": [
+  "Lumen Labs"
+ ],
+ "destinations": [
+  "FR",
+  "DE",
+  "GB",
+  "AU"
+ ],
+ "shipment": {
+  "product": "Bike light",
+  "parcels": [
+   {
+    "id": "300g",
+    "weight_kg": "0.3"
+   },
+   {
+    "id": "500g",
+    "weight_kg": "0.5"
+   }
+  ],
+  "declared_value": {
+   "amount": "40",
+   "currency": "EUR"
+  },
+  "branded": true,
+  "pickup_from": "Shenzhen",
+  "battery": {
+   "present": true,
+   "mah": "2500",
+   "voltage": "3.7",
+   "un_number": "UN3481"
+  }
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "file": "northway.txt",
+   "provider": "Northway"
+  },
+  {
+   "id": "S2",
+   "file": "eastbridge-email.txt",
+   "provider": "Eastbridge"
+  },
+  {
+   "id": "S3",
+   "file": "eastbridge-rates.csv",
+   "provider": "Eastbridge"
+  },
+  {
+   "id": "S4",
+   "file": "westport-cells.txt",
+   "provider": "Westport"
+  },
+  {
+   "id": "S5",
+   "file": "westport-update.txt",
+   "provider": "Westport"
+  },
+  {
+   "id": "S6",
+   "file": "brightmake.txt",
+   "provider": "Brightmake"
+  }
+ ],
+ "tables": [
+  {
+   "source": "S1",
+   "header": 8,
+   "columns": {
+    "destination": "A",
+    "band": "B",
+    "transit": "E"
+   },
+   "prices": [
+    {
+     "column": "C",
+     "label": "Freight (RMB)",
+     "per": "parcel",
+     "currency": "CNY"
+    }
+   ],
+   "service": {
+    "column": "D"
+   }
+  },
+  {
+   "source": "S3",
+   "header": 3,
+   "columns": {
+    "destination": "A",
+    "transit": "F",
+    "minimum_weight": "E"
+   },
+   "prices": [
+    {
+     "column": "C",
+     "label": "运费(元/KG)",
+     "per": "kg",
+     "currency": "CNY"
+    },
+    {
+     "column": "D",
+     "label": "挂号费(元/票)",
+     "per": "parcel",
+     "currency": "CNY"
+    }
+   ],
+   "sheet": "Sheet1",
+   "service": {
+    "column": "B"
+   }
+  },
+  {
+   "source": "S4",
+   "header": 3,
+   "columns": {
+    "destination": "A",
+    "transit": "E"
+   },
+   "prices": [
+    {
+     "column": "C",
+     "label": "Freight (EUR/kg)",
+     "per": "kg",
+     "currency": "EUR"
+    },
+    {
+     "column": "D",
+     "label": "Handling fee (EUR/parcel)",
+     "per": "parcel",
+     "currency": "EUR"
+    }
+   ]
+  }
+ ],
+ "lanes": [
+  {
+   "source": "S2",
+   "destination": "GB",
+   "charges": [
+    {
+     "label": "Freight",
+     "per": "kg",
+     "amount": "38",
+     "evidence": "L6",
+     "currency": "CNY"
+    },
+    {
+     "label": "Registration fee",
+     "per": "parcel",
+     "amount": "15",
+     "evidence": "L6",
+     "currency": "CNY"
+    }
+   ],
+   "service": "带电小包"
+  },
+  {
+   "source": "S2",
+   "destination": "DE",
+   "charges": [
+    {
+     "label": "Freight",
+     "per": "kg",
+     "amount": "41",
+     "evidence": "L7",
+     "currency": "CNY"
+    },
+    {
+     "label": "Registration fee",
+     "per": "parcel",
+     "amount": "16",
+     "evidence": "L7",
+     "currency": "CNY"
+    }
+   ],
+   "service": "带电小包"
+  },
+  {
+   "source": "S2",
+   "destination": "AU",
+   "charges": [
+    {
+     "label": "Freight",
+     "per": "kg",
+     "amount": "52",
+     "evidence": "L8",
+     "currency": "CNY"
+    },
+    {
+     "label": "Registration fee",
+     "per": "parcel",
+     "amount": "18",
+     "evidence": "L8",
+     "currency": "CNY"
+    }
+   ],
+   "service": "带电小包"
+  },
+  {
+   "source": "S5",
+   "destination": "DE",
+   "charges": [
+    {
+     "label": "Freight",
+     "per": "kg",
+     "amount": "8.9",
+     "evidence": "L6",
+     "currency": "EUR"
+    },
+    {
+     "label": "Handling fee",
+     "per": "parcel",
+     "amount": "3.9",
+     "evidence": "L6",
+     "currency": "EUR"
+    }
+   ],
+   "service": "Air"
+  }
+ ],
+ "rules": [
+  {
+   "source": "S1",
+   "minimum_weight": {
+    "kg": "0.5",
+    "evidence": "L14"
+   }
+  },
+  {
+   "source": "S1",
+   "transit_basis": {
+    "evidence": "L15",
+    "from": "receipt"
+   }
+  },
+  {
+   "source": "S2",
+   "minimum_weight": {
+    "kg": "0.1",
+    "evidence": "L9"
+   }
+  },
+  {
+   "source": "S2",
+   "transit": {
+    "min": "6",
+    "max": "9",
+    "evidence": "L14"
+   }
+  },
+  {
+   "source": "S5",
+   "transit": {
+    "min": "5",
+    "max": "8",
+    "evidence": "L7"
+   }
+  },
+  {
+   "source": "S5",
+   "minimum_weight": {
+    "kg": "0.1",
+    "evidence": "Minimum chargeable weight 0.1 kg."
+   }
+  }
+ ],
+ "fees": [
+  {
+   "source": "S2",
+   "label": "Fuel surcharge",
+   "percent": "12",
+   "evidence": "L11",
+   "basis": [
+    "freight"
+   ]
+  },
+  {
+   "source": "S2",
+   "label": "Import duty",
+   "percent": "10",
+   "evidence": "L12",
+   "basis": [
+    "goods_value"
+   ],
+   "covers": [
+    "duties"
+   ]
+  },
+  {
+   "source": "S4",
+   "label": "Peak surcharge",
+   "percent": "8",
+   "evidence": "L11"
+  },
+  {
+   "source": "S5",
+   "label": "Peak surcharge",
+   "percent": "8",
+   "evidence": "L8",
+   "basis": [
+    "freight"
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "source": "S1",
+   "evidence": "L16",
+   "topic": "value_limit",
+   "max": "150",
+   "currency": "EUR"
+  },
+  {
+   "source": "S1",
+   "evidence": "L20",
+   "topic": "pickup",
+   "status": "included"
+  },
+  {
+   "source": "S1",
+   "evidence": "L22",
+   "topic": "battery",
+   "status": "accepted"
+  },
+  {
+   "source": "S2",
+   "evidence": "L10",
+   "topic": "pickup",
+   "status": "included"
+  },
+  {
+   "source": "S2",
+   "evidence": "L10",
+   "topic": "customs",
+   "status": "included"
+  },
+  {
+   "source": "S2",
+   "evidence": "L10",
+   "topic": "delivery",
+   "status": "included"
+  },
+  {
+   "source": "S2",
+   "evidence": "L10",
+   "topic": "duties",
+   "status": "excluded"
+  },
+  {
+   "source": "S2",
+   "evidence": "L13",
+   "topic": "battery",
+   "status": "accepted"
+  },
+  {
+   "source": "S4",
+   "evidence": "Delivery DAP to the door.",
+   "topic": "duties",
+   "status": "excluded"
+  },
+  {
+   "source": "S4",
+   "evidence": "Delivery DAP to the door.",
+   "topic": "delivery",
+   "status": "included"
+  },
+  {
+   "source": "S4",
+   "evidence": "Delivery DAP to the door.",
+   "topic": "term",
+   "status": "DAP"
+  },
+  {
+   "source": "S4",
+   "evidence": "Import duties and VAT are not included.",
+   "topic": "duties",
+   "status": "excluded"
+  },
+  {
+   "source": "S4",
+   "evidence": "L12",
+   "topic": "brand",
+   "status": "conditional"
+  },
+  {
+   "source": "S4",
+   "evidence": "General cargo only.",
+   "topic": "battery",
+   "status": "unconfirmed"
+  },
+  {
+   "source": "S5",
+   "evidence": "L6",
+   "destinations": [
+    "DE"
+   ],
+   "topic": "customs",
+   "status": "included"
+  },
+  {
+   "source": "S5",
+   "evidence": "L6",
+   "destinations": [
+    "DE"
+   ],
+   "topic": "duties",
+   "status": "included"
+  },
+  {
+   "source": "S5",
+   "evidence": "L6",
+   "destinations": [
+    "DE"
+   ],
+   "topic": "delivery",
+   "status": "included"
+  },
+  {
+   "source": "S5",
+   "evidence": "L6",
+   "destinations": [
+    "DE"
+   ],
+   "topic": "term",
+   "status": "DDP"
+  },
+  {
+   "source": "S5",
+   "evidence": "Pickup in Shenzhen is included.",
+   "topic": "pickup",
+   "status": "included"
+  },
+  {
+   "source": "S5",
+   "evidence": "L10",
+   "topic": "battery",
+   "status": "accepted"
+  },
+  {
+   "source": "S5",
+   "evidence": "L11",
+   "topic": "brand",
+   "status": "accepted"
+  },
+  {
+   "source": "S2",
+   "topic": "battery",
+   "status": "not_relevant",
+   "evidence": "L5",
+   "reason": "Only names the service"
+  },
+  {
+   "source": "S3",
+   "topic": "battery",
+   "status": "not_relevant",
+   "evidence": "A1",
+   "reason": "Table title"
+  },
+  {
+   "source": "S4",
+   "topic": "battery",
+   "status": "not_relevant",
+   "evidence": "Please ask about batteries.",
+   "reason": "A request, not a term"
+  }
+ ],
+ "revisions": [
+  {
+   "newer": "S5",
+   "older": [
+    "S4"
+   ],
+   "evidence": "L5"
+  }
+ ],
+ "supplier_quotes": [
+  {
+   "source": "S6",
+   "prices": [
+    {
+     "low": "11.2",
+     "high": "12.8",
+     "currency": "USD",
+     "min_quantity": "500",
+     "max_quantity": "999",
+     "evidence": "L6"
+    },
+    {
+     "low": "10.1",
+     "high": "11.4",
+     "currency": "USD",
+     "min_quantity": "1000",
+     "evidence": "L7"
+    }
+   ],
+   "one_off": [
+    {
+     "amount": "3500",
+     "currency": "USD",
+     "label": "Tooling",
+     "evidence": "L10",
+     "covers": [
+      "tooling"
+     ]
+    }
+   ],
+   "lots": [
+    {
+     "low": "400",
+     "high": "500",
+     "currency": "USD",
+     "label": "Manual assembly cost",
+     "quantity": "200",
+     "evidence": "L13",
+     "covers": [
+      "assembly"
+     ]
+    }
+   ],
+   "scope": [
+    {
+     "item": "electronics",
+     "status": "included",
+     "evidence": "L8"
+    },
+    {
+     "item": "enclosure",
+     "status": "included",
+     "evidence": "L8"
+    },
+    {
+     "item": "battery",
+     "status": "included",
+     "evidence": "L8"
+    },
+    {
+     "item": "assembly",
+     "status": "included",
+     "evidence": "L8"
+    },
+    {
+     "item": "packaging",
+     "status": "excluded",
+     "evidence": "L9"
+    },
+    {
+     "item": "certification",
+     "status": "excluded",
+     "evidence": "L9"
+    }
+   ],
+   "term": {
+    "code": "EXW",
+    "evidence": "L6"
+   },
+   "packaging_minimum": {
+    "quantity": "1000",
+    "unit": "units",
+    "evidence": "L11"
+   },
+   "lead_time": {
+    "min": "25",
+    "max": "30",
+    "evidence": "L12"
+   },
+   "product": "Bike light"
+  }
+ ],
+ "supplier_needs": {
+  "items": [
+   "electronics",
+   "enclosure",
+   "battery",
+   "assembly",
+   "firmware",
+   "testing",
+   "packaging",
+   "certification",
+   "tooling"
+  ],
+  "quantities": [
+   500,
+   1000
+  ]
+ }
+}

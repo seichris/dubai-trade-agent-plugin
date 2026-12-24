@@ -1,0 +1,20 @@
+{
+  "name": "web3-hardware",
+  "interface": {
+    "displayName": "WEB3 LLC"
+  },
+  "plugins": [
+    {
+      "name": "dubai-trade-agent",
+      "source": {
+        "source": "local",
+        "path": "./openai/dubai-trade-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

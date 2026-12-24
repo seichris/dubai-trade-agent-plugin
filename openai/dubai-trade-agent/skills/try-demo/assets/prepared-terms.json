@@ -1,0 +1,63 @@
+{
+  "about": "Synthetic demo. These readings were prepared in advance so the demo runs offline. In normal use Claude reads each document and the engine checks the reading in the same way.",
+  "requirements": {
+    "title": "500 bike computers, Shenzhen to Rotterdam",
+    "synthetic": true,
+    "product": {"description": "bike computers", "quantity": 500, "unit": "units"},
+    "battery": {"present": true, "description": "installed lithium batteries"},
+    "route": {
+      "stops": [
+        {"name": "Shenzhen factory", "short": "Shenzhen"},
+        "Dubai",
+        {"name": "Rotterdam warehouse", "short": "Rotterdam"}
+      ],
+      "pickup": true,
+      "delivery": true
+    },
+    "currency": "USD",
+    "excluded_costs": ["duties", "taxes"],
+    "evidence": {
+      "product.quantity": "500 bike computers with installed lithium batteries",
+      "battery.present": "installed lithium batteries",
+      "route.stops": "from our Shenzhen factory via Dubai to a Rotterdam warehouse",
+      "excluded_costs": "excluding duties and taxes"
+    }
+  },
+  "quotes": {
+    "A": {
+      "charges": [
+        {"id": "leg-1-freight", "label": "Shenzhen factory to Dubai terminal", "covers": ["pickup", "leg-1"], "amount": "840", "currency": "USD", "evidence": "USD 840 from the Shenzhen factory to the Dubai terminal in 3 days."}
+      ],
+      "not_covered": [{"covers": ["transfer-1", "leg-2", "delivery"], "evidence": "Service ends at the terminal."}],
+      "conditions": [{"id": "battery-acceptance", "covers": ["leg-1"], "status": "accepted", "evidence": "We accept these devices with installed batteries for this leg."}],
+      "transit": [{"covers": ["pickup", "leg-1"], "days": 3, "evidence": "USD 840 from the Shenzhen factory to the Dubai terminal in 3 days."}]
+    },
+    "B": {
+      "charges": [
+        {"id": "leg-1-freight", "label": "Shenzhen factory to Dubai", "covers": ["pickup", "leg-1"], "amount": "990", "currency": "USD", "evidence": "Shenzhen factory to Dubai USD 990."},
+        {"id": "leg-2-freight", "label": "Dubai to Rotterdam warehouse", "covers": ["leg-2", "delivery"], "amount": "1110", "currency": "USD", "evidence": "Dubai to Rotterdam warehouse USD 1,110."},
+        {"id": "dubai-transfer", "label": "Dubai transfer", "covers": ["transfer-1"], "status": "unpriced", "evidence": "Dubai transfer charged separately at a rate to be confirmed."}
+      ],
+      "conditions": [{"id": "battery-acceptance", "covers": ["leg-1", "leg-2"], "status": "accepted", "evidence": "Devices with installed batteries accepted on both legs."}],
+      "transit": [{"covers": ["pickup", "leg-1", "transfer-1", "leg-2", "delivery"], "days": 8, "evidence": "Allow 8 days overall."}]
+    },
+    "C": {
+      "charges": [
+        {"id": "through-rate", "label": "Shenzhen factory to Rotterdam warehouse, transfer included", "covers": ["pickup", "leg-1", "transfer-1", "leg-2", "delivery"], "amount": "2350", "currency": "USD", "evidence": "USD 2,350 from the Shenzhen factory to your Rotterdam warehouse via Dubai, including the transfer."}
+      ],
+      "conditions": [{"id": "battery-acceptance", "covers": ["leg-1", "leg-2"], "status": "unconfirmed", "evidence": "Standard cargo rates apply."}],
+      "transit": [{"covers": ["pickup", "leg-1", "transfer-1", "leg-2", "delivery"], "days": 7, "evidence": "Transit time 7 days."}]
+    }
+  },
+  "replies": {
+    "B1": {
+      "charges": [{"id": "dubai-transfer", "label": "Dubai transfer", "covers": ["transfer-1"], "amount": "320", "currency": "USD", "evidence": "The Dubai transfer will cost USD 320 for this shipment."}]
+    },
+    "B2": {
+      "charges": [{"id": "dubai-transfer", "label": "Dubai transfer", "covers": ["transfer-1"], "amount": "350", "currency": "USD", "evidence": "The Dubai transfer is now USD 350."}]
+    }
+  },
+  "extra_replies": [
+    {"id": "B2", "quote": "B", "text": "Update to our last message. The Dubai transfer is now USD 350. Everything else stays the same."}
+  ]
+}

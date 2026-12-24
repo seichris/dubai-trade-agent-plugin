@@ -1,0 +1,21 @@
+{
+  "operation": "record",
+  "offer": {
+    "service": "boxes",
+    "currency": "AED",
+    "scope": "Dubai pickup | 15x10x6 cm kraft | one colour | tax included | per box",
+    "id": "sample-b",
+    "revision": 1,
+    "provider": "Fictional sample-b",
+    "source": "Synthetic example sample-b",
+    "excerpt": "AED 1 each plus AED 150 setup. Pickup incl. tax. Minimum AED 50. 50 to 1000 boxes in 2027.",
+    "confirmed": true,
+    "valid_from": "2027-01-01",
+    "valid_until": "2027-12-31",
+    "min_qty": 50,
+    "max_qty": 1000,
+    "unit_cents": 100,
+    "setup_cents": 15000,
+    "minimum_cents": 5000
+  }
+}

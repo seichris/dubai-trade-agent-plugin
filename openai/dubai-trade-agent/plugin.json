@@ -1,10 +1,10 @@
 {
   "name": "dubai-trade-agent",
-  "version": "0.3.0",
-  "description": "Compare supplier and shipping quotes for a hardware launch. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply.",
+  "version": "0.4.0",
+  "description": "Source products and services, draft bilingual inquiries and compare hardware and freight quotes. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply.",
   "author": {
     "name": "WEB3 LLC",
-    "url": "https://seichris.github.io/dubai-trade-agent-plugin/"
+    "url": "https://dubai-trade-agent.wimyz8pp.workers.dev/"
   },
   "keywords": [
     "freight",
@@ -13,7 +13,7 @@
     "sourcing",
     "logistics"
   ],
-  "homepage": "https://seichris.github.io/dubai-trade-agent-plugin/",
+  "homepage": "https://dubai-trade-agent.wimyz8pp.workers.dev/",
   "repository": "https://github.com/seichris/dubai-trade-agent-plugin",
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "extensions": {
@@ -22,11 +22,11 @@
         "displayName": "Dubai Trade Agent",
         "developerName": "WEB3 LLC",
         "shortDescription": "Compare hardware and freight quotes",
-        "longDescription": "Compare supplier and shipping quotes for a hardware launch. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply. Use your own documents or try a fictional shipment from Shenzhen through Dubai. The bundled Python scripts run in your workspace. You review and send any requests yourself.",
+        "longDescription": "Source products and services, draft bilingual inquiries and compare hardware and freight quotes. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply. Use your own documents or try a fictional shipment from Shenzhen through Dubai. The bundled Python scripts run in your workspace. Supplier inquiries stay drafts unless you authorize delivery through a separate approved buyer tool.",
         "category": "Productivity",
-        "websiteURL": "https://seichris.github.io/dubai-trade-agent-plugin/",
-        "privacyPolicyURL": "https://seichris.github.io/dubai-trade-agent-plugin/privacy.html",
-        "termsOfServiceURL": "https://seichris.github.io/dubai-trade-agent-plugin/terms.html",
+        "websiteURL": "https://dubai-trade-agent.wimyz8pp.workers.dev/",
+        "privacyPolicyURL": "https://dubai-trade-agent.wimyz8pp.workers.dev/privacy.html",
+        "termsOfServiceURL": "https://dubai-trade-agent.wimyz8pp.workers.dev/terms.html",
         "supportURL": "https://github.com/seichris/dubai-trade-agent-plugin/issues",
         "defaultPrompt": [
           "Run the guided shipment demo.",

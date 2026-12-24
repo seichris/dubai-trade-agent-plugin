@@ -2,7 +2,7 @@
 
 A free prototype from WEB3 LLC for hardware founders building in China, testing in Dubai and selling internationally. Check figures against the wording of a quote. Separate complete offers from missing charges, draft follow-ups and update the decision after a new reply.
 
-[Interactive example](https://seichris.github.io/dubai-trade-agent-plugin/) · [Downloads](https://github.com/seichris/dubai-trade-agent-plugin/releases/latest) · [Privacy](https://seichris.github.io/dubai-trade-agent-plugin/privacy.html) · [Terms](https://seichris.github.io/dubai-trade-agent-plugin/terms.html)
+[Interactive example](https://dubai-trade-agent.wimyz8pp.workers.dev/) · [Downloads](https://github.com/seichris/dubai-trade-agent-plugin/releases/latest) · [Privacy](https://dubai-trade-agent.wimyz8pp.workers.dev/privacy.html) · [Terms](https://dubai-trade-agent.wimyz8pp.workers.dev/terms.html)
 
 ## Install
 
@@ -25,6 +25,14 @@ codex plugin add dubai-trade-agent@web3-hardware
 **ZIP** — Where your workspace supports custom plugin uploads, choose the Claude ZIP for Claude or the OpenAI ZIP for a compatible OpenAI host. These are direct downloads. Directory availability depends on platform review and workspace settings.
 
 Start a new session and ask “Run the Dubai Trade Agent guided demo.” Try “Use the fictional box offers to compare 100 and 500 units.” Use a fresh folder for examples.
+
+## Source custom packaging or services
+
+Ask “Help me source 100, 500 and 1,000 printed mailers for Shenzhen delivery. Prepare Taobao and AliExpress enquiries and track the replies.” Supply seller IDs, listing links and the product details you have permission to use. Check translations, dimensions and currency. The new skill supports Chinese and English requests for products, services and packaging.
+
+The downloadable plugin includes a local inquiry ledger. It records drafts, delivery references and incoming replies while preventing duplicate claims. It has no built-in marketplace account or unattended polling. For manual delivery, send the draft yourself and provide the receipt and replies. Automatic search, delivery or collection requires an appropriately authorized tool in your host and permission for that operation. Taobao requires [prior written platform approval](https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20250822113153903/20250822113153903.html) for third-party agents. AliExpress listing search alone does not grant messaging access. The directory editions are separate.
+
+[Explore public rates](https://dubai-trade-agent.wimyz8pp.workers.dev/rates) for warehousing, packaging and shipping. These never include your private seller conversations.
 
 ## Offline demonstration
 

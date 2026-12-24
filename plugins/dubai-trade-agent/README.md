@@ -7,6 +7,7 @@ Dubai Trade Agent by WEB3 LLC helps hardware founders manage a shipment, from ch
 | Ask Claude to | Skill |
 | --- | --- |
 | Start a shipment for 500 bike computers from Shenzhen to Rotterdam via Dubai | `start-shipment` |
+| Source custom boxes from Taobao and AliExpress and prepare bilingual requests | `source-suppliers` |
 | Check these three factories against our criteria | `shortlist-partners` |
 | Draft a separate quote request for each forwarder | `prepare-enquiries` |
 | Compare these quotes | `compare-quotes` |
@@ -43,4 +44,4 @@ The comparison report contains every partner's terms. Keep it to yourself. Draft
 
 ## What it does not do
 
-It does not send messages, book, pay or check customs rules. You review and send each draft. It needs Python 3.9 or later where Claude runs commands. PDFs, images and old XLS files have to be copied to text first, which Claude does. In a shipment project the report marks such figures as copied.
+The Python program cannot contact anyone, book, pay or check customs rules. The source-suppliers skill prepares requests and tracks replies locally. Sending requires your explicit approval and a separate marketplace-authorized buyer tool in your host. Without one you send manually. It needs Python 3.9 or later where Claude runs commands. PDFs, images and old XLS files have to be copied to text first, which Claude does. In a shipment project the report marks such figures as copied.

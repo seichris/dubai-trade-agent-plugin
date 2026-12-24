@@ -43,6 +43,23 @@ function configure(){
   $("kg").replaceChildren(new Option("All weights",""),...weights.map(n=>new Option(n<1?n*1000+" g":n+" kg",String(n))));
   for(const btn of $("lanes").children)btn.setAttribute("aria-pressed",String(btn.dataset.lane===lane));
 }
+function shippingTools(){
+  const kg=Number($("kg").value);
+  const target=lane==="dubai-us"?"the United States":$("dest").value||"[EU country]";
+  const weight=kg?(kg<1?kg*1000+" g":kg+" kg"):"[packed weight]";
+  const fields=["len","wid","hei"].map(id=>$(id));
+  const valid=fields.every(f=>f.value&&f.checkValidity());
+  const dims=fields.map(f=>f.valueAsNumber);
+  const volume=dims.reduce((v,n)=>v*Math.ceil(n),1);
+  const bill=Math.ceil(Math.max(kg,volume/5000)*2)/2;
+  $("dimension").textContent=!valid?"Enter three positive dimensions up to 300 cm.":!kg?"Select a packed weight in the parcel filter.":
+    "At "+weight+" actual weight, UPS bills "+bill+" kg by weight and volume. "+
+    (bill>Math.ceil(kg*2)/2?"Use the "+bill+" kg price band instead. ":"")+
+    "The table stays at the selected weight. Verify service limits.";
+  $("enquiry").textContent="Please quote a single electronic device from Dubai to "+target+
+    " [postcode], packed weight "+weight+", outside dimensions "+(valid?dims.join(" × ")+" cm":"[L × W × H in cm]")+
+    ". It contains [count] installed rechargeable lithium-ion battery/batteries rated [Wh each]. UN 38.3 test summary [availability]. Can you confirm acceptance, account approval, required packaging, marks and documents in writing? Please itemize the billable weight, base rate, pickup, fuel, battery charges, taxes, duties and any other fees. Include transit time, quote validity and who pays each charge.";
+}
 function render(){
   const q=$("query").value.trim().toLowerCase().split(/\s+/);
   const country=$("dest-label").hidden?"":$("dest").value;
@@ -55,6 +72,7 @@ function render(){
   $("battery").hidden=!["dubai-us","dubai-eu"].includes(lane);
   const count=new Set(rows.map(r=>r.provider)).size;
   $("summary").textContent=rows.length+" rates · "+count+(count===1?" provider":" providers")+" · "+rows.filter(r=>!active(r)).length+" flagged";
+  shippingTools();
   $("hint").textContent=weight?"Parcel references only. The 250 g examples use the 500 g tariff if the box fits that band. Check terms before comparing.":"Grouped by service and provider. Prices use different units and may exclude fees.";
   $("rows").replaceChildren(...(rows.length?rows.map(card):[make("p","No matches. Try another destination, weight or search term.")]));
   const params=new URLSearchParams();
@@ -70,6 +88,10 @@ async function start(){
   const response=await fetch(endpoint,{credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(15000)});
   if(!response.ok)throw Error("Unavailable");
   rates=(await response.json()).rates;
+  const statuses=new Map(rates.map(r=>[r.source.split("#")[0],r.state]));
+  const verified=[...statuses.values()].filter(state=>state==="verified").length;
+  $("check-status").textContent=verified+" of "+statuses.size+" sources currently have a successful automated check. Other sources are manually reviewed or flagged. Flagged rates stay out of the plugin.";
+  for(const id of ["len","wid","hei"])$(id).oninput=shippingTools;
   const order=Object.keys(labels);
   rates.sort((a,b)=>order.indexOf(section(a))-order.indexOf(section(b))||a.provider.localeCompare(b.provider)||
     (a.destination||"").localeCompare(b.destination||"")||(a.kg||a.quantity||a.cbm||a.minKg||0)-(b.kg||b.quantity||b.cbm||b.minKg||0));

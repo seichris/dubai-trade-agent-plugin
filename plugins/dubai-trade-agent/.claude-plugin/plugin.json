@@ -1,8 +1,8 @@
 {
   "name": "dubai-trade-agent",
   "displayName": "Dubai Trade Agent",
-  "version": "0.4.0",
-  "description": "Source products and services, draft bilingual inquiries and compare hardware and freight quotes. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply.",
+  "version": "0.5.0",
+  "description": "Submit a sourcing request to WEB3 LLC with approval, check replies, draft bilingual inquiries and compare hardware and freight quotes. Check figures against the source, reuse dated service prices, draft questions and revise the decision after a reply.",
   "author": {
     "name": "WEB3 LLC",
     "url": "https://dubai-trade-agent.wimyz8pp.workers.dev/"

@@ -7,6 +7,7 @@ Dubai Trade Agent by WEB3 LLC helps hardware founders manage a shipment, from ch
 | Ask Claude to | Skill |
 | --- | --- |
 | Start a shipment for 500 bike computers from Shenzhen to Rotterdam via Dubai | `start-shipment` |
+| Submit a sourcing request to WEB3 LLC after preview and consent, or check a saved request | `request-quotes` |
 | Source custom boxes from Taobao and AliExpress and prepare bilingual requests | `source-suppliers` |
 | Check these three factories against our criteria | `shortlist-partners` |
 | Draft a separate quote request for each forwarder | `prepare-enquiries` |
@@ -38,10 +39,10 @@ The rate book compares your own confirmed terms in a single workspace. Confirm t
 
 ## Your data
 
-Project files stay in a `trade-agent-data` folder inside the folder you work in. That folder tells Git to ignore it. The plugin has no server, no connector and no account of its own, and its program makes no network requests. Claude reads the documents you share as part of your conversation, so your Claude plan's normal data terms apply. In Cowork, a task may run in Anthropic's cloud and work on copies of the files it needs.
+Project files stay in a `trade-agent-data` folder inside the folder you work in. That folder tells Git to ignore it. All comparison tools run locally. The optional request-quotes skill submits your approved brief to WEB3 LLC via HTTPS, and retrieves results. Save the private receipt locally and never share it. The team may share specifications with relevant suppliers. Requests expire in 90 days. See [privacy](https://dubai-trade-agent.wimyz8pp.workers.dev/privacy). Claude reads the documents you share as part of your conversation, so your Claude plan's normal data terms apply. In Cowork, a task may run in Anthropic's cloud and work on copies of the files it needs.
 
 The comparison report contains every partner's terms. Keep it to yourself. Drafts are checked so that one partner does not see another partner's information.
 
 ## What it does not do
 
-The Python program cannot contact anyone, book, pay or check customs rules. The source-suppliers skill prepares requests and tracks replies locally. Sending requires your explicit approval and a separate marketplace-authorized buyer tool in your host. Without one you send manually. It needs Python 3.9 or later where Claude runs commands. PDFs, images and old XLS files have to be copied to text first, which Claude does. In a shipment project the report marks such figures as copied.
+The program cannot message sellers directly, book, pay or check customs rules. The source-suppliers skill prepares requests and tracks replies locally. Sending requires your explicit approval and a separate marketplace-authorized buyer tool in your host. Without one you send manually. It needs Python 3.9 or later where Claude runs commands. PDFs, images and old XLS files have to be copied to text first, which Claude does. In a shipment project the report marks such figures as copied.

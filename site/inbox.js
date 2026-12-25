@@ -35,10 +35,10 @@ export function offers(data){
  block.append(node("h2","Your sourcing update"),node("p",data.summary));
  for(const r of data.replies){
   const card=node("article",null,"offer");
-  card.append(node("strong",r.supplier),node("p",r.quantity.toLocaleString("en-US")+" units · "+(r.amount?r.currency+" "+r.amount+" total":"Total unconfirmed"),"label"),node("p",r.terms));
+  card.append(node("strong",r.supplier),node("p",r.quantity.toLocaleString("en-US")+" units · "+(r.amount?"Quoted amount "+r.currency+" "+r.amount:"Amount unconfirmed"),"label"),node("p",r.terms));
   if(r.amount&&r.quantity>1){
    const per=(Number(r.amount)/r.quantity).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:4});
-   card.append(node("small","Known costs per unit ≈ "+r.currency+" "+per+" · excludes unconfirmed charges"));
+   card.append(node("small","Quoted amount per unit ≈ "+r.currency+" "+per+" · check the terms for extra charges"));
   }
   block.append(card);
  }

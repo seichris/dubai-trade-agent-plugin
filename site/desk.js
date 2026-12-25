@@ -47,7 +47,7 @@ function edit(row){
   const price=control(f,"Total including known fees · leave blank if unknown",r.amount,null,13,false);
   price.placeholder="e.g. 900.00";price.inputMode="decimal";price.pattern="[0-9]{1,10}([.][0-9]{1,2})?";
   const terms=control(f,"Reply, source, lead time and exclusions",r.terms,null,1500);
-  terms.placeholder="Customer-visible. State what is included and which costs still need confirmation.";
+  terms.placeholder="Show how the amount was calculated. Label included fees and any extra or unconfirmed charges separately.";
   f.append(button("Remove reply",()=>{if(confirm("Remove this reply from the draft?")){items.delete(f);f.remove();dirty=true;preview.replaceChildren()}},"danger"));
   items.set(f,()=>({supplier:supplier.value,quantity:+qty.value,currency:cur.value,amount:price.value,terms:terms.value}));
   replies.append(f);return supplier;

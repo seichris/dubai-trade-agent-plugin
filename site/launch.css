@@ -1,0 +1,33 @@
+.grid::before{opacity:.64;mask-image:radial-gradient(ellipse at 68% 48%,black,transparent 77%)}
+.hero{grid-template-columns:52% 48%;padding:48px 0 56px}
+.hero h1{font-size:clamp(43px,4.87vw,64px);line-height:1.04;letter-spacing:-.061em}
+.copy .intro{font-size:clamp(17px,1.35vw,20px);max-width:480px}
+.atlas{margin:0;min-width:0;text-align:center}
+.earth{width:109%;margin:-5% 0 -2% -4.5%;aspect-ratio:1.13;position:relative}
+#globe{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#globe:active{cursor:grabbing}
+#markets{display:inline-flex;gap:4px;padding:4px;background:white;border-radius:28px;border:1px solid #dfe4f4;box-shadow:0 6px 20px #2c43830b}
+#markets button{background:transparent;color:#4b546b;font-size:14px;border:0;border-radius:24px;padding:10px 19px;box-shadow:none}
+#markets button:hover{background:#edf1ff}
+#markets button[aria-pressed=true]{color:white;background:#202e56}
+#itinerary{margin-top:11px;color:#535f79}
+#launch .scene::before{display:none}
+#launch .scene{background:radial-gradient(ellipse,#dce5ff,transparent 71%)}
+#launch .note{position:relative;bottom:auto;margin-top:-22px;justify-self:end}
+#launch .panel{transform:none}
+#sourcing{border-top:1px solid var(--line)}
+.story p:not(.label),#launch p:not(.label){font-size:18px}
+.story img{height:clamp(445px,40vw,530px)}
+@media(max-width:1050px){.hero{gap:0}.hero h1{font-size:4.85vw}.hero .intro,#begin{max-width:97%}#begin button{padding-inline:13px}}
+@media(max-width:880px){
+ .hero{grid-template-columns:100%;gap:16px;padding:42px 0}.hero h1{font-size:min(9vw,66px)}
+ .hero .intro,#begin{max-width:475px}.atlas{width:min(520px,100%);margin:auto}
+ .earth{margin-top:0}.story img{height:380px}.story .split>div{order:initial}
+ #launch .scene{min-height:0;gap:14px}
+}
+@media(max-width:540px){
+ .hero{padding:32px 0 38px;gap:6px}.hero h1{font-size:9.19vw}.hero .intro{font-size:16px}
+ #begin{margin-top:18px}#begin div{flex-direction:row}#begin input{padding:7px;flex:1}
+ #begin button{font-size:13px;padding:13px 10px}#begin small{font-size:12px}
+ #markets button{font-size:13px;padding:10px 14px}.story img{height:310px}.story p:not(.label),#launch p:not(.label){font-size:16px}
+}

@@ -88,5 +88,5 @@ fetch("/api/rates",{credentials:"omit",referrerPolicy:"no-referrer",signal:Abort
 
 // Pass the draft within this tab. The URL and the initial HTTP request contain no specifications.
 el('begin').onsubmit=()=>{
-  try{sessionStorage.setItem('jeeb.question', el('item').value.trim())}catch{}
+  try{sessionStorage.setItem('jl.idea', el('item').value.trim())}catch{}
 };

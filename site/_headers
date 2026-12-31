@@ -9,3 +9,5 @@
   Cache-Control: no-store
 /connect
   Cache-Control: no-store
+/projects
+  Cache-Control: no-store

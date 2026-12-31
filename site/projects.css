@@ -1,0 +1,26 @@
+.portal{max-width:1080px}
+.portal h2{line-height:1.15;margin:0 0 16px}
+aside .line{margin-bottom:20px}
+aside h2{margin:0!important}
+aside details{margin:26px 0}
+.entry,.sheet,.portal blockquote{overflow-wrap:anywhere}
+.entry strong{font-size:17px}
+.portal blockquote{margin:0 0 24px;padding:13px 18px;border-left:3px solid var(--blue);background:#f4f6ff;white-space:pre-wrap}
+#status{margin:0 0 20px}
+#status .label{margin-top:0}
+#status h2{overflow-wrap:anywhere;font-size:clamp(28px,3vw,42px)}
+#plan p,#history p,.offer p{white-space:pre-line}
+#sample{margin-top:12px}
+#list{max-height:55vh;overflow:auto}
+#feedback:empty{display:none}
+#replies .sheet{border-top:4px solid #415bee}
+#replies summary{text-transform:none}
+#replies .offer{font-size:16px}
+#replies .offer p{margin:4px 0}
+#project details p{overflow-wrap:anywhere}
+#guest .sheet{margin-top:14px}
+#project .sheet h3{margin:20px 0 6px}
+#project .sheet h3+p{margin-top:0}
+#guest .sheet .buttons a{font-size:14px}
+#project .sheet details{margin:20px 0}
+@media(max-width:850px){#list{display:flex;gap:12px;max-height:none}#list .entry{min-width:215px;width:75%;flex-shrink:0}aside details{margin:10px 0 12px}.portal{padding-top:26px}}

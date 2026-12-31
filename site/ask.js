@@ -14,7 +14,7 @@ function quote(row){
  card.append(node("strong",row.provider),node("b",row.value),node("p",row.scope),node("small",row.note),node("br"),source);
  return card;
 }
-function render(reply,box){
+function render(reply,box,raw){
  box.replaceChildren(node("span","JeebLana · Public prices", "label"),node("p",reply.message));
  const extra=node("details");
  extra.append(node("summary","Show "+(reply.rows.length-3)+" more rates"));
@@ -26,7 +26,10 @@ function render(reply,box){
   if(ev.ctrlKey||ev.metaKey||ev.shiftKey)return;
   try{sessionStorage.setItem("jeeb.brief",JSON.stringify(reply.brief))}catch{}
  };
- tools.append(request,link);
+ const project=node("a","Plan with AI →");
+ project.href="/projects";
+ project.onclick=()=>{try{sessionStorage.setItem("jl.idea",raw)}catch{}};
+ tools.append(project,request,link);
  box.append(node("small","JeebLana fee · AED 0 during the pilot. Review and approve the brief before anything is sent."),tools);
  if(reply.options.length){
   const options=node("div",null,"choices");
@@ -46,9 +49,9 @@ async function ask(text){
   const res=await fetch("/api/rates",{credentials:"omit",signal:AbortSignal.timeout(11000)});
   if(!res.ok)throw Error();
   const reply=lookup(raw,(await res.json()).rates,context);
-  context=reply.ctx;render(reply,box);
+  context=reply.ctx;render(reply,box,raw);
  }catch{
-  render({message:"I couldn’t load the catalogue. You can try again or prepare a request.",brief:{spec:raw},link:"/rates",options:[],rows:[]},box);
+  render({message:"I couldn’t load the catalogue. You can try again or prepare a request.",brief:{spec:raw},link:"/rates",options:[],rows:[]},box,raw);
  }finally{
   busy=false;$("restart").disabled=false;$("ask").querySelector("button").disabled=false;
  }

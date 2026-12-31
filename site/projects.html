@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projects · JeebLana</title><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/inbox.css"><link rel="stylesheet" href="/projects.css"></head>
+<body><header><nav class="wrap"><a class="brand" href="/"><img src="/mark.svg" width="34" height="34" alt="">JeebLana</a><a href="/ask">Quick prices</a><a href="/requests#inbox">My requests</a><button class="btn" id="logout" hidden>Sign out</button></nav></header>
+<main class="wrap portal"><div id="feedback" role="status" hidden></div>
+<section class="request-layout" id="guest" hidden>
+<div><p class="label">Founder workspace &nbsp; / &nbsp; Free pilot</p>
+<h1>Start with <em>an idea.</em></h1>
+<p>Describe your product once. Come back to a sourcing plan, a factory enquiry in English and Chinese and a list of decisions to make.</p>
+<ol class="path"><li>Review the plan and public rates</li><li>Approve a brief for the sourcing team</li><li>Compare replies and refine your next batch</li></ol></div>
+<div class="sheet">
+<blockquote id="previewIdea" hidden></blockquote>
+<div id="welcome"><h2>Save your first project</h2><p>Create a private account with a sign-in key. You can use it on any device. No email required.</p>
+<button id="newAccount">Create account →</button><hr>
+<form id="login"><label>Already have a key?<input name="key" type="password" placeholder="Paste your sign-in key" required autocomplete="current-password"></label>
+<div class="buttons"><button class="movie">Sign in</button><a href="/ask">Check prices without signing in</a></div></form></div>
+<div id="signup" hidden><h2>Save your sign-in key</h2><p>Keep this key in a password manager. Anyone with it can open your projects. We can’t recover it if you lose it.</p>
+<label>Private account key<input readonly type="password" autocomplete="off" id="key"></label>
+<div class="buttons"><button id="copy" class="movie">Copy key</button><button id="reveal" class="back">Show key</button></div>
+<label class="consent"><input type="checkbox" id="saved"><span>I saved my key and read the <a href="/privacy" target="_blank" rel="noopener">privacy notice</a>.</span></label>
+<div class="buttons"><button id="register" disabled>Open workspace →</button><button class="back" id="cancel">Cancel</button></div></div>
+</div></section>
+<section class="workspace" id="account" hidden>
+<aside><div class="line"><h2>Projects</h2><button id="fresh">+ New</button></div><div id="list"></div>
+<details><summary>Account &amp; privacy</summary>
+<p class="fine">Projects expire 90 days after creation. Submitted requests have separate private links and expiry dates. Signing out leaves those links in My requests on this device. Forget them there on shared devices.</p><button class="danger" id="close">Delete account</button></details></aside>
+<div>
+<form class="sheet" id="idea"><p class="label">New project</p><h2>What do you want to make?</h2>
+<label>Product idea<textarea id="thought" required minlength="4" maxlength="1000" rows="5" placeholder="A GPS bike computer. I need printed mailer boxes for 100, 500 and 1,000 units, shipped flat to Dubai."></textarea></label>
+<button id="sample" type="button" class="back">Use a bike computer example</button>
+<p class="fine">JeebLana saves this project for 90 days and uses Cloudflare Workers AI to prepare your plan. Omit personal details, secrets and confidential designs. Only a separate, approved brief goes to our sourcing team.</p>
+<button>Prepare my plan →</button></form>
+<section id="project" hidden>
+<div id="status" aria-live="polite"></div>
+<div id="replies"></div><div id="plan"></div>
+<div id="sources"></div>
+<form id="request" class="sheet" hidden><div id="fields"><h2>Edit the supplier brief</h2>
+<div class="inline"><label>Category<select name="kind"><option>Packaging</option><option>Product</option><option>Service</option><option>Freight</option></select></label>
+<label>Item or service<input name="item" required maxlength="100" placeholder="Custom mailer boxes"></label></div>
+<label>Specifications<textarea name="spec" required minlength="8" maxlength="2000" rows="7" placeholder="140 × 100 × 55 mm inside, kraft E-flute, one-colour logo. Include setup and shipping."></textarea></label>
+<label>Quantities <small>Up to six, separated by commas. Include the unit in your specifications.</small><input name="quantities" required maxlength="70" placeholder="100, 500, 1000"></label>
+<div class="inline"><label>Delivery city &amp; country<input name="city" required maxlength="100" placeholder="Shenzhen, China"></label><label>When do you need it?<input name="deadline" required maxlength="80" placeholder="Within 3 weeks"></label></div>
+<p class="fine">Leave out names, contact details, credentials, confidential documents and exact addresses.</p>
+<button type="submit">Review before sharing →</button></div>
+<div id="review" hidden><h2>Review your request</h2><div id="preview"></div>
+<label class="consent"><input type="checkbox" id="consent"><span>I authorize WEB3 LLC to store this brief for up to 90 days and share these specifications with relevant suppliers to request quotes. I’ve read the <a href="/privacy" target="_blank" rel="noopener">privacy notice</a>.</span></label>
+<div class="buttons"><button type="button" class="movie" id="edit">Edit</button><button type="submit" id="submit">Submit request →</button></div></div>
+</form>
+<form id="refine" class="sheet"><h2>What should change?</h2><label>Answer the question or adjust your idea<textarea id="change" rows="3" required minlength="4" maxlength="1000" placeholder="Change the insert to recycled cardboard. Keep the same quantities."></textarea></label>
+<p class="fine">Workers AI will prepare another draft. Previously submitted requests stay unchanged. Keep updates free of private information.</p><button>Revise the plan →</button></form>
+<details class="sheet"><summary>Project history</summary><div id="history"></div><button id="remove" class="danger">Delete project</button></details>
+</section>
+</div></section>
+</main><script type="module" src="/projects.js"></script><footer class="wrap"><div>WEB3 LLC <a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/requests#inbox">My requests</a><a href="/connect">Connected apps</a></div></footer></body></html>

@@ -1,3 +1,4 @@
+import {attachOutreach} from "./outreach.js";
 import {$,node,flash,api,date,brief,entry,offers} from "./inbox.js";
 let page=0,active="",dirty=false,loading=false;
 function error(e){
@@ -33,6 +34,15 @@ function edit(row){
   const previous=node("details");previous.append(node("summary","Published result · "+(row.seen?"Opened":"Unread")),offers(row.result));
   panel.append(previous,node("p","Draft revisions stay private until you publish again.","fine"));
  }
+ attachOutreach(panel,row,(supplier,rows)=>{
+  const used=Array.from(items.values(),read=>read());
+  if(used.length+rows.length>20)return flash("Up to 20 replies fit in a comparison.",true);
+  if(rows.some(r=>used.some(old=>old.quantity===r.quantity&&old.supplier===supplier)))
+   return flash("A row for this supplier and quantity already exists. Review the existing row before adding a correction.",true);
+  for(const r of rows)add({...r,supplier});
+  dirty=true;preview.replaceChildren();replies.scrollIntoView();
+  flash("Added to the unsaved comparison. Check totals against the source before saving.");
+ });
  panel.append(form);
  const stage=control(form,"Customer status",row.stage,row.published?["Ready"]:["Received","Sourcing","Awaiting replies"]);
  stage.disabled=!!row.published;
